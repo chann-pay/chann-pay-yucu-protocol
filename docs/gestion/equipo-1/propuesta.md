@@ -1,9 +1,9 @@
 # Propuesta final · Equipo 1
 
-**Módulo:** cobro en pesos desde la cuenta de la artesana: puerto `PayoutPort` ([#112](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/112), ya fusionado en el PR [#239](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/pull/239)) y su flujo en pantalla "Ya estoy en la tienda" ([#114](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/114)).
+**Módulo:** cobro en pesos desde la cuenta de la artesana: puerto `PayoutPort` ([#112](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/112), ya fusionado en el PR [#239](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/pull/239)) y su flujo en pantalla "Ya estoy en la tienda" ([#114](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/114)).
 **Organización:** Colectivo de Artesanas Textiles de la Mixteca Alta `[DATOS DE EJEMPLO / SIMULADOS]`
 **Equipo (4 integrantes):** @nallely-lopez (eduScrum Master), @Ab396, @LeninBautistaaa, @Dani0GO
-**Issue:** [#197](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/197) · Sub-issue [#206](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/206)
+**Issue:** [#197](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/197) · Sub-issue [#206](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/206)
 
 > **Aviso de datos de ejemplo (simulados).** Lo marcado `[DATOS DE EJEMPLO / SIMULADOS]` son datos de referencia que autorizó el docente: en los Sprints 1 a 3 el equipo trabajó un caso distinto y todavía no hay validación en campo con una organización productora. No hay nombres reales, teléfonos ni documentos privados ([PRIVACIDAD.md](../../research/PRIVACIDAD.md)).
 
@@ -72,7 +72,7 @@ Todo lo de esta sección es de referencia `[DATOS DE EJEMPLO / SIMULADOS]`: el e
 - Red de puntos de cobro en efectivo (anclas como MicoPay) que convierte el saldo en pesos.
 - La artesana nunca ve cripto: solo ve el monto en pesos (ADR-004).
 
-**Qué es real, qué es demostración y qué está pendiente** (según la tabla de estado del [README](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol#implementation-status)):
+**Qué es real, qué es demostración y qué está pendiente** (según la tabla de estado del [README](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol#implementation-status)):
 
 | Parte | Estado |
 |---|---|
@@ -179,7 +179,7 @@ Cada renglón suma las horas de los cuatro integrantes, y cada columna da las ho
 ## Evidencia y siguientes pasos
 
 **Evidencia que se puede revisar**
-- Código del módulo: PR [#239](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/pull/239) (`PayoutPort`, fusionado el 13 de noviembre de 2026) y pruebas en [`src/tests/chain_ports.test.ts`](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/src/tests/chain_ports.test.ts).
+- Código del módulo: PR [#239](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/pull/239) (`PayoutPort`, fusionado el 13 de noviembre de 2026) y pruebas en [`src/tests/chain_ports.test.ts`](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/src/tests/chain_ports.test.ts).
 - Entregas de los Sprints 1 a 3 (corresponden al caso anterior del curso, antes de integrarse a Yucu):
   - Sprint 1: enlace pendiente <!-- TODO: pegar enlace real de Classroom, Drive o issue -->
   - Sprint 2: enlace pendiente <!-- TODO: pegar enlace real -->

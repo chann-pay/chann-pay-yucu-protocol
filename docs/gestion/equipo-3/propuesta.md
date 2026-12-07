@@ -1,7 +1,7 @@
 # Propuesta Final · Equipo 3
 
-**Módulo:** [#120](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/120) · CryptoEngine: SHA-256 real, sin respaldo falso y huella de la foto completa
-**Sub-issue:** [#212](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/212) · Issue padre: [#199](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/199)
+**Módulo:** [#120](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/120) · CryptoEngine: SHA-256 real, sin respaldo falso y huella de la foto completa
+**Sub-issue:** [#212](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/212) · Issue padre: [#199](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/199)
 **Organización:** Yosondua (Mixteca de Oaxaca)
 **eduScrum Master:** @IsaiasBrayanLopez · **Integrantes:** @AlexViva-0, @IsaiasBrayanLopez, @Jazlynn22
 
@@ -26,7 +26,7 @@
 1. `sha256Hex()` es un hash de 53 bits rellenado con ceros hasta 64 caracteres. Lo usan `src/core/ai/RaizAIOracles.ts` (4 usos) y `src/core/sdk/RaizProtocolSDK.ts` (1 uso). Se pueden encontrar dos entradas distintas con la misma "huella" con poco esfuerzo.
 2. `computeSha256()` usa ese mismo cálculo como respaldo cuando no hay WebCrypto y lo devuelve como si fuera SHA-256 (rompe la regla 3 de `AGENTS.md`).
 3. `generateCommunityDigest()` solo toma los primeros 100 caracteres de la foto y el audio en base64: casi toda la foto puede cambiar sin que cambie la huella.
-4. La huella incluye `producerName` y `community`. Como hay pocos nombres posibles, cualquiera puede adivinar de quién es una huella ([ADR-004](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/pull/104), D5).
+4. La huella incluye `producerName` y `community`. Como hay pocos nombres posibles, cualquiera puede adivinar de quién es una huella ([ADR-004](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/pull/104), D5).
 5. Una foto tomada con el teléfono puede llevar la ubicación GPS de la casa de la artesana ([`BASE_DE_DATOS.md`](../../arquitectura/BASE_DE_DATOS.md), sección 5).
 
 **Por qué le importa a Yosondua.** Yucu existe para que productores y artesanas de la Mixteca registren sus lotes, prueben su origen y vendan sin intermediarios ([`AGENTS.md`](../../../AGENTS.md)). El ejemplo de registro del propio proyecto es justamente un lote de Yosondúa: la persona dice "Tengo 20 kilos de café de Yosondúa" y la app guarda la huella de ese lote ([`ARCHITECTURE.md`](../../ARCHITECTURE.md), Fase 1). Esa huella es lo único que un comprador puede revisar para confiar en el origen, así que:
@@ -154,13 +154,13 @@ El costo de la calidad sigue las categorías del Plan de Calidad del Sprint 2: *
 
 | Evidencia | Dónde | Estado |
 |---|---|---|
-| Implementación en repositorio | [PR #341](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/pull/341) | ✅ Fusionado el 2026-11-23 en `main`: implementó SHA-256 real, huella de la foto completa y JSON canónico; la limpieza de GPS (parte de E3) sigue pendiente |
-| Issue del módulo | [#120](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/120) | Cerrada por PR #341; limpieza de GPS y metadatos se entrega el 2026-11-26 |
+| Implementación en repositorio | [PR #341](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/pull/341) | ✅ Fusionado el 2026-11-23 en `main`: implementó SHA-256 real, huella de la foto completa y JSON canónico; la limpieza de GPS (parte de E3) sigue pendiente |
+| Issue del módulo | [#120](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/120) | Cerrada por PR #341; limpieza de GPS y metadatos se entrega el 2026-11-26 |
 | Código actual | [`src/core/crypto/CryptoEngine.ts`](../../../src/core/crypto/CryptoEngine.ts) | SHA-256 real con WebCrypto activo; pendiente incorporar la limpieza de metadatos EXIF/GPS |
 | Prototipo de Yucu (PWA) | [`README.md`](../../../README.md#quickstart), sección Quickstart | 🟡 Prototipo; se ejecuta con `npm run dev` según el Quickstart |
 | Pruebas de la huella | [`complete_system_audit.test.ts`](../../../src/tests/complete_system_audit.test.ts), [`dynamic_process.test.ts`](../../../src/tests/dynamic_process.test.ts) | Actualizadas en #341 con JSON canónico |
-| Plan de informe | [#213](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/213) | [PR #369](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/pull/369) en revisión |
-| Carta de entendimiento | [#214](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/214) | [PR #370](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/pull/370) en revisión (borrador) |
+| Plan de informe | [#213](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/213) | [PR #369](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/pull/369) en revisión |
+| Carta de entendimiento | [#214](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/214) | [PR #370](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/pull/370) en revisión (borrador) |
 
 **Siguientes pasos**
 

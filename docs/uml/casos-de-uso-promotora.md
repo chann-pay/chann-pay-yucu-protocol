@@ -1,6 +1,6 @@
 # Use case diagram: community promoter
 
-This diagram shows what a community promoter does in Yucu Protocol, mostly to help artisans who do not have a phone. She scans the artisan's QR card on her own phone, the artisan types her PIN to sign, and the key is erased from the promoter's phone when signing ends.
+This diagram shows what a community promoter does in chann-pay-chann-pay-yucu-protocol, mostly to help artisans who do not have a phone. She scans the artisan's QR card on her own phone, the artisan types her PIN to sign, and the key is erased from the promoter's phone when signing ends.
 The note at the bottom states what the promoter can not do: receive the artisan's money or keep her key (AGENTS.md rule 1). The two use cases tagged "phase 2 · testnet" are built only on testnet.
 
 ![Use case diagram: community promoter](img/casos-de-uso-promotora.png)
@@ -11,7 +11,7 @@ The note at the bottom states what the promoter can not do: receive the artisan'
 |---|---|---|
 | Community promoter | actor | ADR-002 section 3 (item 2); ADR-004 D4 |
 | Artisan | actor (secondary) | ADR-004 D3 and D4 |
-| Yucu Protocol | system boundary | AGENTS.md ("Qué es este proyecto") |
+| chann-pay-chann-pay-yucu-protocol | system boundary | AGENTS.md ("Qué es este proyecto") |
 | Help an artisan without a phone | use case | ADR-002 section 3 (item 2); ADR-004 D4 |
 | Accompany lot registration | use case | ADR-004 D3 and D10 |
 | Sign with the artisan's QR card | use case | ADR-004 D4; AGENTS.md rule 1 |

@@ -1,6 +1,6 @@
 # Carta de entendimiento · Equipo 3 y Yosondua
 
-**Sub-issue:** [#214](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/214) · Issue padre: [#199](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/199) · Compromisos tomados de la [Propuesta Final (#212)](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/212)
+**Sub-issue:** [#214](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/214) · Issue padre: [#199](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/199) · Compromisos tomados de la [Propuesta Final (#212)](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/212)
 
 > Esta carta es de **buena fe**. No crea obligaciones económicas ni legales para nadie. Este texto público no lleva nombres de personas, solo cargos; el original en papel, con nombres y firmas, lo guarda el docente y **nunca se sube al repositorio**.
 
@@ -12,7 +12,7 @@
 
 ## 2. Antecedentes y propósito
 
-**Antecedentes.** El equipo trabajó con Yosondua desde la sesión de trabajo del Sprint 1 y preparó una Propuesta Final (#212) para mejorar una parte de Yucu, una aplicación de prueba para que productores y artesanas de la Mixteca registren sus lotes y prueben su origen. La parte que mejoró el equipo es la "huella" de cada lote: un código que cambia si alguien altera la foto o los datos del lote. Ese trabajo ya está en el repositorio ([#120](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/120), cerrado el 23 de noviembre de 2026 con el [PR #341](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/pull/341)).
+**Antecedentes.** El equipo trabajó con Yosondua desde la sesión de trabajo del Sprint 1 y preparó una Propuesta Final (#212) para mejorar una parte de Yucu, una aplicación de prueba para que productores y artesanas de la Mixteca registren sus lotes y prueben su origen. La parte que mejoró el equipo es la "huella" de cada lote: un código que cambia si alguien altera la foto o los datos del lote. Ese trabajo ya está en el repositorio ([#120](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/120), cerrado el 23 de noviembre de 2026 con el [PR #341](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/pull/341)).
 
 **Propósito (en una frase).** Que Yosondua conozca y pruebe, sin costo y con información inventada, cómo Yucu protege la huella de un lote, para darnos su opinión antes de la Feria de Integración del 1 de diciembre de 2026.
 

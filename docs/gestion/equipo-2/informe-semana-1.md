@@ -1,6 +1,6 @@
 ﻿# Informe de avance — Semana 1
 
-**Proyecto:** Yucu Protocol  
+**Proyecto:** chann-pay-chann-pay-yucu-protocol  
 **Equipo:** Equipo 2 — Equipo de Luis (**EQUIPO LUIS**)  
 **Sprint:** Sprint 4  
 **Periodo:** `[PENDIENTE DE CONFIRMAR: fechas cubiertas]`  

@@ -4,7 +4,7 @@ import * as path from 'path';
 
 async function generateWordDoc() {
   const doc = new Document({
-    title: 'Yucu Protocol - Stellar Soroban Executive Dossier',
+    title: 'chann-pay-chann-pay-yucu-protocol - Stellar Soroban Executive Dossier',
     description: 'Executive Presentation Dossier for Denelle Dixon & The Stellar Development Foundation Leadership',
     creator: 'Prof. José Alfredo Román Cruz & Open Hub TecNM',
     sections: [
@@ -101,7 +101,7 @@ async function generateWordDoc() {
             shading: { type: ShadingType.CLEAR, fill: 'F3F4F6' },
             children: [
               new TextRun({ text: 'Speaker Script: ', bold: true, italics: true, color: 'D97706' }),
-              new TextRun({ text: '"Good morning, Denelle and members of the Stellar leadership team. I am José Alfredo Román Cruz, computer science faculty lead at TecNM Tlaxiaco in Oaxaca, Mexico. Today, on behalf of our university and our student researchers, we present Yucu Protocol. Yucu is an open-source, foundational infrastructure primitive built on Soroban. It delivers what Stellar has uniquely championed from day one: transforming financial access from an abstract promise into mathematical certainty for the most marginalized, resilient producers on Earth."', italics: true }),
+              new TextRun({ text: '"Good morning, Denelle and members of the Stellar leadership team. I am José Alfredo Román Cruz, computer science faculty lead at TecNM Tlaxiaco in Oaxaca, Mexico. Today, on behalf of our university and our student researchers, we present chann-pay-chann-pay-yucu-protocol. Yucu is an open-source, foundational infrastructure primitive built on Soroban. It delivers what Stellar has uniquely championed from day one: transforming financial access from an abstract promise into mathematical certainty for the most marginalized, resilient producers on Earth."', italics: true }),
             ],
           }),
 

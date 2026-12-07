@@ -28,7 +28,7 @@ By establishing an open **Attestation Engine**—the Stellar counterpart to the 
 │                              THIRD-PARTY PROTOCOL CONSUMERS                            │
 │    (Coffee Cooperatives, European Importers, Ethical Retailers, Agtech dApps)          │
 └───────────────────────────────────────────┬────────────────────────────────────────────┘
-                                            │ consumes via @chann-pay-yucu-protocol/sdk
+                                            │ consumes via @chann-pay-chann-pay-yucu-protocol/sdk
 ┌───────────────────────────────────────────▼────────────────────────────────────────────┐
 │                                RAÍZ PROTOCOL CORE STACK                                │
 ├────────────────────────────────────────────────────────────────────────────────────────┤
@@ -255,10 +255,10 @@ pub fn execute_secondary_sale(
 
 ---
 
-## 6. Developer SDK Reference (`@chann-pay-yucu-protocol/sdk`)
+## 6. Developer SDK Reference (`@chann-pay-chann-pay-yucu-protocol/sdk`)
 
 ```typescript
-import { RaizProtocolSDK } from '@chann-pay-yucu-protocol/sdk';
+import { RaizProtocolSDK } from '@chann-pay-chann-pay-yucu-protocol/sdk';
 
 // Initialize SDK instance
 const yucu = new RaizProtocolSDK({

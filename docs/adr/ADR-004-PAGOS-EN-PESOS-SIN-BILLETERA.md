@@ -7,7 +7,7 @@
 
 * **Estado:** Fase 1 aceptada · Fase 2 aceptada solo en testnet (mainnet requiere resolver la sección 5)
 * **Fecha:** 26 de octubre de 2026
-* **Decide:** Mantenedores de Yucu Protocol (Open Hub TecNM, Tlaxiaco), después de una validación de arquitectura con revisión de código, contratos, integraciones, amenazas, privacidad y experiencia de uso
+* **Decide:** Mantenedores de chann-pay-chann-pay-yucu-protocol (Open Hub TecNM, Tlaxiaco), después de una validación de arquitectura con revisión de código, contratos, integraciones, amenazas, privacidad y experiencia de uso
 * **Relación:** Confirma [ADR-003](./ADR-003-NO-CUSTODIAL-Y-TRUSTLESS-WORK.md) (no custodial; D5: llave en el teléfono de cada persona) y lo adapta a personas mayores con celular compartido. Retoma la tarjeta QR comunitaria de [ADR-002](./ADR-002-OFFLINE-FIRST-PWA-AND-RURAL-IDENTITY.md).
 
 > El nombre del archivo dice "sin billetera" porque así se llamó la primera propuesta. La decisión final es que la artesana **sí tiene su propia cuenta**, pero **invisible**: nunca ve la palabra billetera ni nada de cripto.

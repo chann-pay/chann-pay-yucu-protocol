@@ -1,5 +1,5 @@
 # 🚀 Expediente Oficial para Carga en Tech Rebel (`techrebel.world`)
-**Proyecto:** Yucu Protocol  
+**Proyecto:** chann-pay-chann-pay-yucu-protocol  
 **Institución:** Tecnológico Nacional de México (TecNM Campus Tlaxiaco)  
 **Etapa:** Paso de *Idea / Pre-MVP* ➔ a **`Prototype` / `MVP Validado en Testnet`**
 
@@ -9,7 +9,7 @@
 ---
 
 ### 1. Información General del Producto
-* **Product Name:** `Yucu Protocol`
+* **Product Name:** `chann-pay-chann-pay-yucu-protocol`
 * **One-Liner / Pitch Corto:**  
   `Open-source digital public good for harvest traceability, verifiable provenance, and fair escrow settlements for indigenous producers and elderly farmers in Oaxaca, anchored on Stellar and Soroban.`
 * **Category / Sectors:**  
@@ -26,7 +26,7 @@
 
 ### 3. Solución Técnica (*Solution & 3 Pillars*)
 * **Summary:**  
-  `Yucu Protocol implementa una arquitectura trimodal de cero fricción:`
+  `chann-pay-chann-pay-yucu-protocol implementa una arquitectura trimodal de cero fricción:`
   1. `Trazabilidad Offline-First (Modo Parcela): PWA estándar W3C con almacenamiento local en IndexedDB y captura por voz en lengua originaria (Tu'un Savi / Mixteco) y español rural mediante Web Audio API a 24kbps Opus.`
   2. `Atestación Criptográfica en Stellar: Digest canónico SHA-256 anclado en contratos inteligentes de Soroban (lot_passport) y gemelo físico con etiqueta Hang-Tag QR (ISO/IEC 18004).`
   3. `Liquidación Condicionada vía Trustless Work Escrow (ADR-001): Bloqueo de USDC por compradores institucionales con liberación por hitos (30% a la atestación de cosecha y 70% a la entrega en bodega comunitaria) con salida a pesos SPEI vía Etherfuse.`

@@ -1,4 +1,4 @@
-# Yucu Protocol - Sincronizador de Issues v1.2.0 para GitHub
+# chann-pay-chann-pay-yucu-protocol - Sincronizador de Issues v1.2.0 para GitHub
 # Actualiza y genera los issues estratégicos que documentan la nueva arquitectura
 
 import os
@@ -7,7 +7,7 @@ import json
 import time
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-REPO = "Open-Hub-Tec/chann-pay-yucu-protocol"
+REPO = "Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol"
 
 headers = {
     "Authorization": f"token {TOKEN}",
@@ -75,7 +75,7 @@ NEW_ISSUES = [
 ### 📌 Diagnóstico del Problema en Ethereum (EAS)
 Ethereum Attestation Service (EAS) genera **State Bloat crónico**: almacenar datos de telemetría de tránsito y pesaje para siempre en Ethereum es económicamente insostenible y satura la red ($15–$50 USD en L1, $0.20–$0.80 en L2).
 
-### 🛠️ Solución Implementada en Yucu Protocol
+### 🛠️ Solución Implementada en chann-pay-chann-pay-yucu-protocol
 - [x] Contrato inteligente en Rust `#![no_std]` en `contracts/attestation_registry/src/lib.rs`.
 - [x] **Almacenamiento Temporal (`env.storage().temporary()`):** La telemetría de tránsito (temperatura, peso de sacos, humedad) vive 60 días a costo de gas casi nulo ($0.00001 XLM).
 - [x] **Almacenamiento Persistente (`env.storage().persistent()`):** El sello de origen definitivo se ancla permanentemente con renovación automática de renta (`extend_ttl`).
@@ -83,7 +83,7 @@ Ethereum Attestation Service (EAS) genera **State Bloat crónico**: almacenar da
 
 ---
 ### 📚 Referencias
-* [docs/standards/YUCU_RWA_ATTESTATION_SPEC.md](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/standards/YUCU_RWA_ATTESTATION_SPEC.md)"""
+* [docs/standards/YUCU_RWA_ATTESTATION_SPEC.md](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/standards/YUCU_RWA_ATTESTATION_SPEC.md)"""
     },
     {
         "title": "[AI/Oracles]: Enjambre de 6 Agentes Autónomos de Atestación Multimodal (YucuAgentSwarm)",
@@ -120,7 +120,7 @@ A partir de 2026/2027, el reglamento europeo **ESPR (Ecodesign for Sustainable P
 
 ---
 ### 📚 Documentación
-* [docs/standards/YUCU_RWA_ATTESTATION_SPEC.md](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/standards/YUCU_RWA_ATTESTATION_SPEC.md)"""
+* [docs/standards/YUCU_RWA_ATTESTATION_SPEC.md](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/standards/YUCU_RWA_ATTESTATION_SPEC.md)"""
     },
     {
         "title": "[Cultural/IP]: Escudo de Propiedad Intelectual Colectiva Indígena y Regalías Perpetuas (8% + 2% Tequio)",
@@ -139,7 +139,7 @@ En cumplimiento con la **Ley Federal de Protección del Patrimonio Cultural de l
 - [x] Cero comisiones a intermediarios depredadores."""
     },
     {
-        "title": "[DevTools/Hooks]: Biblioteca de React Hooks (@chann-pay-yucu-protocol/react) y Widget Embebible <YucuPassportBadge />",
+        "title": "[DevTools/Hooks]: Biblioteca de React Hooks (@chann-pay-chann-pay-yucu-protocol/react) y Widget Embebible <YucuPassportBadge />",
         "labels": ["developer-tools", "react", "hooks", "widgets"],
         "body": """## 📦 Herramientas de Integración para Plataformas Externas
 

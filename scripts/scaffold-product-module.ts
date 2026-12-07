@@ -60,7 +60,7 @@ export const ${opt.category.toUpperCase()}_PRODUCT_CONFIG = {
   stages: [
     { id: "s1", name: "Recolección en Parcela Tradicional", authority: "Productor Comunitario" },
     { id: "s2", name: "Inspección Fitosanitaria en Laboratorio", authority: "TecNM Campus Tlaxiaco" },
-    { id: "s3", name: "Sellado de Lote Hang-Tag QR en Soroban", authority: "Yucu Protocol Node" },
+    { id: "s3", name: "Sellado de Lote Hang-Tag QR en Soroban", authority: "chann-pay-chann-pay-yucu-protocol Node" },
     { id: "s4", name: "Recepción en Bodega y Liquidación SPEI", authority: "Trustless Work Escrow" }
   ]
 };`;

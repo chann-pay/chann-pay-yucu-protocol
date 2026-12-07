@@ -3,7 +3,7 @@
 > **English summary.**
 >
 > **Purpose:**  
-> This document protects the privacy of artisans, producers and speakers who take part in field research for the Yucu Protocol. The repository is public. Everything uploaded can be read, copied and archived by anyone, and it remains in the git history even after deletion. People who give their time never agreed to appear on the internet just because they talked to the team.
+> This document protects the privacy of artisans, producers and speakers who take part in field research for the chann-pay-chann-pay-yucu-protocol. The repository is public. Everything uploaded can be read, copied and archived by anyone, and it remains in the git history even after deletion. People who give their time never agreed to appear on the internet just because they talked to the team.
 >
 > **Main rules:**  
 > 1. Written consent is required before publishing any name, voice or image. A verbal permission to record is not enough. The signed consent must clearly say the person accepts publication on the internet.  

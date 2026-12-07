@@ -3,7 +3,7 @@
 A foundational question in fair-trade marketplace economics is:
 > *If an indigenous producer sells a micro-lot of coffee or artisanal textiles to a specialty buyer/reseller, and later lists additional inventory directly in the cooperative showcase, how does the reseller compete without being undercut?*
 
-This document outlines the **economic alignment, value-add transformation, and game-theoretic incentives** engineered into the **Yucu Protocol** on Stellar and Soroban.
+This document outlines the **economic alignment, value-add transformation, and game-theoretic incentives** engineered into the **chann-pay-chann-pay-yucu-protocol** on Stellar and Soroban.
 
 ---
 

@@ -1,4 +1,4 @@
-# Arquitectura de Yucu Protocol
+# Arquitectura de chann-pay-chann-pay-yucu-protocol
 
 * **Estado:** prototipo en Stellar **testnet**. La tabla "Qué es real y qué es simulado" del [`README.md`](../README.md) dice el estado de cada módulo.
 * **Decisiones que manda este documento:** [ADR-001](./adr/ADR-001-TRUSTLESS-WORK-ESCROW.md) (escrow con Trustless Work), [ADR-002](./adr/ADR-002-OFFLINE-FIRST-PWA-AND-RURAL-IDENTITY.md) (PWA sin señal y tarjeta QR), [ADR-003](./adr/ADR-003-NO-CUSTODIAL-Y-TRUSTLESS-WORK.md) (no custodial) y [ADR-004](./adr/ADR-004-PAGOS-EN-PESOS-SIN-BILLETERA.md) (la artesana cobra en pesos con una cuenta invisible), [ADR-005](./adr/ADR-005-INFRAESTRUCTURA-DE-ATESTACIONES.md) (atestaciones en Attest Protocol, con el índice y las reglas de Yucu), [ADR-006](./adr/ADR-006-DATOS-FUERA-DE-LA-CADENA-E-IA.md) (datos fuera de la cadena e IA), [ADR-007](./adr/ADR-007-MOTOR-DE-ATESTACIONES-POR-VOZ.md) (motor de atestaciones por voz y texto) y [ADR-008](./adr/ADR-008-COMMUNICATION-CHANNELS-AND-WHATSAPP-ALTERNATIVES.md) (chat propio en lugar de WhatsApp). Si algo de aquí contradice un ADR, manda el ADR.

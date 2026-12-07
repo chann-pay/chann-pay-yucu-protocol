@@ -9,7 +9,7 @@ pptx.defineLayout({ name: 'WIDESCREEN_16_9', width: 13.333, height: 7.5 });
 pptx.layout = 'WIDESCREEN_16_9';
 
 // Configure Presentation Properties
-pptx.title = 'Yucu Protocol - Stellar Soroban Pitch Deck';
+pptx.title = 'chann-pay-chann-pay-yucu-protocol - Stellar Soroban Pitch Deck';
 pptx.subject = 'On-Chain Verifiable RWA Attestations & Fair Escrow Infrastructure';
 pptx.author = 'Prof. José Alfredo Román Cruz & Open Hub TecNM';
 pptx.company = 'Instituto Tecnológico de Tlaxiaco / Open Hub TecNM';
@@ -129,7 +129,7 @@ const C_CARD_BORDER = 'E5E7EB';// Card Border
   });
 
   slide.addNotes(
-    "Good morning, Denelle and members of the Stellar leadership team. I am José Alfredo Román Cruz, computer science faculty lead at TecNM Tlaxiaco in Oaxaca, Mexico. Today, on behalf of our university and our student researchers, we present Yucu Protocol. Yucu is an open-source, foundational infrastructure primitive built on Soroban. It delivers what Stellar has uniquely championed from day one: transforming financial access from an abstract promise into mathematical certainty for the most marginalized, resilient producers on Earth."
+    "Good morning, Denelle and members of the Stellar leadership team. I am José Alfredo Román Cruz, computer science faculty lead at TecNM Tlaxiaco in Oaxaca, Mexico. Today, on behalf of our university and our student researchers, we present chann-pay-chann-pay-yucu-protocol. Yucu is an open-source, foundational infrastructure primitive built on Soroban. It delivers what Stellar has uniquely championed from day one: transforming financial access from an abstract promise into mathematical certainty for the most marginalized, resilient producers on Earth."
   );
 }
 
@@ -389,7 +389,7 @@ const C_CARD_BORDER = 'E5E7EB';// Card Border
       align: 'center',
     });
 
-    // Bar 2: With Yucu Protocol (Full Emerald Green)
+    // Bar 2: With chann-pay-chann-pay-yucu-protocol (Full Emerald Green)
     slide.addShape(pptx.shapes.ROUNDED_RECTANGLE, {
       x: 1.0,
       y: rowY + 0.53,
@@ -398,7 +398,7 @@ const C_CARD_BORDER = 'E5E7EB';// Card Border
       fill: { color: '10B981' },
       line: { color: '059669' },
     });
-    slide.addText('Yucu Protocol: 98% Direct to Producer', {
+    slide.addText('chann-pay-chann-pay-yucu-protocol: 98% Direct to Producer', {
       x: 1.0,
       y: rowY + 0.53,
       w: barTotalW * 0.98,

@@ -1,5 +1,5 @@
 # 📱 Ficha de Pruebas de Usabilidad y Fricción en Campo: [TEST #02 - San Juan Mixtepec]
-**Proyecto:** Yucu Protocol  
+**Proyecto:** chann-pay-chann-pay-yucu-protocol  
 **Institución:** Instituto Tecnológico de Tlaxiaco (TecNM)  
 **Equipo de Investigación:** Jazlynn Barrios Velasco, Isaías Brayan López Domínguez, Rafael Ayala Coronel, Alex Antonio Victoria Vásquez (7º Semestre Grupo 7US)  
 **Comunidad:** San Juan Mixtepec, Mixteca Alta, Oaxaca  

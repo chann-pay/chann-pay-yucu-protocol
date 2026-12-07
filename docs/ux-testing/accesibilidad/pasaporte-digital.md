@@ -1,6 +1,6 @@
 # Pasaporte digital del lote MX-2024-884
 
-El 24 de noviembre de 2026 revisé la vista de comprador en español, con letra Normal, del lote «Frijol Negro Criollo & Maíz Azul». Usé Chrome Headless 158.0.8127.0 con un teléfono emulado de 412 × 823 píxeles CSS y densidad 1,75. Abrí el enlace directo y esperé a que cargaran Plus Jakarta Sans y Material Symbols. [Abrir el pasaporte de ejemplo](https://chann-pay-yucu-protocol.vercel.app/?cert=lot-884)
+El 24 de noviembre de 2026 revisé la vista de comprador en español, con letra Normal, del lote «Frijol Negro Criollo & Maíz Azul». Usé Chrome Headless 158.0.8127.0 con un teléfono emulado de 412 × 823 píxeles CSS y densidad 1,75. Abrí el enlace directo y esperé a que cargaran Plus Jakarta Sans y Material Symbols. [Abrir el pasaporte de ejemplo](https://chann-pay-chann-pay-yucu-protocol.vercel.app/?cert=lot-884)
 
 ## Lighthouse móvil
 

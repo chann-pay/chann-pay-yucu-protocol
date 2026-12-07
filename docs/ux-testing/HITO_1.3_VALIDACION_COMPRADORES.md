@@ -8,8 +8,8 @@
 | Fuente | Equipo (GitHub) | Fecha | Participantes | Qué se midió | ¿Se usa aquí? |
 |---|---|---|---|---|---|
 | Entrevista a una compradora, Tlaxiaco | `hernandezsantiagoj843-alt` y equipo | 14 oct 2026 | 1 compradora de productos de la Mixteca | 5 preguntas abiertas. El SUS no se completó porque la participante tenía poco tiempo y no entendió algunas preguntas | Sí |
-| Prueba de usabilidad con la PWA ([#82](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/82)) | `vallevelascofernando-ship-it` y equipo | 15 y 25 oct 2026 | 3 estudiantes que simulan consumidores éticos | Tareas T1–T5 con *think-aloud* y SUS | Sí, con la salvedad de que no son compradores reales |
-| Encuesta a consumidores ([#81](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/81)) | `Jorge3105` y equipo | oct 2026 | 3 consumidores | 10 preguntas cerradas sobre hábitos de compra | Sí |
+| Prueba de usabilidad con la PWA ([#82](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/82)) | `vallevelascofernando-ship-it` y equipo | 15 y 25 oct 2026 | 3 estudiantes que simulan consumidores éticos | Tareas T1–T5 con *think-aloud* y SUS | Sí, con la salvedad de que no son compradores reales |
+| Encuesta a consumidores ([#81](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/81)) | `Jorge3105` y equipo | oct 2026 | 3 consumidores | 10 preguntas cerradas sobre hábitos de compra | Sí |
 | Requisitos de un comprador de chocolate de metate | `YulianaMorales18` y equipo | oct 2026 | 1 comprador | Entrevista de requisitos. Las tareas y el SUS **no** se midieron: el equipo usó el ejemplo de #68 y lo marcó como referencia | Solo los requisitos y la disposición a pagar |
 | [`buyer-validation-report.md`](./buyer-validation-report.md) | `LuisAlexisMorales` | 21 oct 2026 | 6 perfiles (Tlaxiaco, Oaxaca, Huajuapan, Ñumí, Puebla) | Necesidades por frecuencia. No dice fechas ni quién entrevistó | Sí, como indicio |
 | "Benchmark resuelto" de #68 y su copia en #84 | — | — | — | Tiempos y SUS de 95 | **No.** Es un ejemplo de cómo llenar el reporte, no una prueba de campo |
@@ -53,10 +53,10 @@ Son dos respuestas. No alcanzan para fijar precios ni comisiones, pero sí muest
 
 | Hallazgo | Qué implica | Dónde |
 |---|---|---|
-| El hash de Stellar confunde (T3) y el SUS es bajo | El comprador tampoco debe ver hashes ni términos técnicos: un sello que diga "Origen verificado" y, solo si lo pide, el enlace al explorador. Va en la misma línea que ADR-004 (D1) para la artesana | [#98](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/98), [#108](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/108) |
-| Quieren ver precio y envío antes de decidir | La compra muestra precio, costo de envío y fecha aproximada desde el principio. En la fase 2 la comisión va encima del precio y se muestra (ADR-004, D11) | [#96](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/96), [#115](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/115) |
+| El hash de Stellar confunde (T3) y el SUS es bajo | El comprador tampoco debe ver hashes ni términos técnicos: un sello que diga "Origen verificado" y, solo si lo pide, el enlace al explorador. Va en la misma línea que ADR-004 (D1) para la artesana | [#98](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/98), [#108](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/108) |
+| Quieren ver precio y envío antes de decidir | La compra muestra precio, costo de envío y fecha aproximada desde el principio. En la fase 2 la comisión va encima del precio y se muestra (ADR-004, D11) | [#96](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/96), [#115](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/115) |
 | Rechazan comisiones altas | Confirma que la artesana no pague y que la comisión sea baja, pública y justificada en `src/config/protocolFees.ts`. El "0 % de comisión" del texto de #68 ya no es cierto para la compra protegida | [ADR-004](../adr/ADR-004-PAGOS-EN-PESOS-SIN-BILLETERA.md), D11 |
-| Les preocupa la reventa | Es justo lo que prueba el pasaporte del lote firmado por la artesana (ADR-004, D3) y el verificador público | [#110](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/110), [ADR-005](../adr/ADR-005-INFRAESTRUCTURA-DE-ATESTACIONES.md) |
+| Les preocupa la reventa | Es justo lo que prueba el pasaporte del lote firmado por la artesana (ADR-004, D3) y el verificador público | [#110](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/110), [ADR-005](../adr/ADR-005-INFRAESTRUCTURA-DE-ATESTACIONES.md) |
 | Nadie reporta haber pedido datos personales | Respalda publicar lo mínimo (ADR-004, D5) | — |
 
 ## 6. Límites y siguiente ronda

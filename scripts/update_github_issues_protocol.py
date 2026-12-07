@@ -23,7 +23,7 @@ ISSUES_DATA = [
 
 ### 👤 User Story
 > **As an** indigenous smallholder farmer or elderly female artisan in the Mixteca Highlands,  
-> **I want** to access the Yucu Protocol using a simple 4-digit code sent to my mobile phone via SMS or through my physical Community QR Card,  
+> **I want** to access the chann-pay-chann-pay-yucu-protocol using a simple 4-digit code sent to my mobile phone via SMS or through my physical Community QR Card,  
 > **So that** I can authenticate my harvest registrations and receive payments without having to understand private keys, passwords, or 24-word seed phrases.
 
 ---
@@ -102,13 +102,13 @@ ISSUES_DATA = [
 
 ### 👤 User Story
 > **As a** rural producer registering agricultural lots on Stellar,  
-> **I want** all blockchain network fees (*stroops / XLM gas*) to be fully sponsored by the Yucu Protocol relayer,  
+> **I want** all blockchain network fees (*stroops / XLM gas*) to be fully sponsored by the chann-pay-chann-pay-yucu-protocol relayer,  
 > **So that** I never have to purchase, hold, or calculate cryptocurrency to submit verifiable harvest attestations.
 
 ---
 
 ### 📜 Technical Architecture & Relay Specification
-* **Fee-Bump Transactions:** Utilizes Stellar CAP-0015 Fee-Bump Transactions where `fee_source` is the Yucu Protocol Treasury Account.
+* **Fee-Bump Transactions:** Utilizes Stellar CAP-0015 Fee-Bump Transactions where `fee_source` is the chann-pay-chann-pay-yucu-protocol Treasury Account.
 * **Deterministic Key Derivation:** Derives valid 56-character Stellar public keys (`G...`) from salted user credentials via PBKDF2/Ed25519.
 * **Gasless Paymaster Contract:** Interacts with Soroban smart contracts through sponsored envelope transactions.
 
@@ -408,7 +408,7 @@ ISSUES_DATA = [
 
 ### 🏛️ Protocol Architecture Role
 * **Layer:** Layer 3 / 5 - Public Verification Showcase & B2B Settlement Portal
-* **Component:** `src/components/BuyerShowcaseScreen.tsx` & `@chann-pay-yucu-protocol/sdk`
+* **Component:** `src/components/BuyerShowcaseScreen.tsx` & `@chann-pay-chann-pay-yucu-protocol/sdk`
 * **Target Delivery:** Sprint 4 (November 16 – November 22, 2026)
 
 ---
@@ -423,7 +423,7 @@ ISSUES_DATA = [
 ### 📜 Technical Specifications
 * **Verifiable Registry:** Public audit explorer displaying the Stellar ledger transaction hash, Soroban contract addresses, and raw attestation digests.
 * **Direct Cart & Order Flow:** Multi-lot purchasing with currency toggling (MXN, USDC, EURC).
-* **SDK Binding:** Enables external websites and roaster e-commerce stores to query lot availability and attestation validity via `@chann-pay-yucu-protocol/sdk`.
+* **SDK Binding:** Enables external websites and roaster e-commerce stores to query lot availability and attestation validity via `@chann-pay-chann-pay-yucu-protocol/sdk`.
 
 ---
 
@@ -454,7 +454,7 @@ ISSUES_DATA = [
 
 ### 👤 User Story
 > **As the** TecNM engineering research team, faculty advisers, and community leadership,  
-> **We want** to validate the complete Yucu Protocol stack with 50+ real indigenous producers across the Mixteca Highlands in coffee, honey, palm, and backstrap loom textiles,  
+> **We want** to validate the complete chann-pay-chann-pay-yucu-protocol stack with 50+ real indigenous producers across the Mixteca Highlands in coffee, honey, palm, and backstrap loom textiles,  
 > **So that** we guarantee 100% offline resilience, voice extraction in Tu'un Savi, zero-seed phrase accessibility for elders, and audited Trustless Work milestone payouts.
 
 ---

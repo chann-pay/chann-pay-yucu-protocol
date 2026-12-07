@@ -1,5 +1,5 @@
 # 📱 Ficha de Pruebas de Usabilidad y Fricción en Campo: [TEST #03 - San Juan Ñumí]
-**Proyecto:** Yucu Protocol (Módulo de Miel y Trazabilidad Apícola)  
+**Proyecto:** chann-pay-chann-pay-yucu-protocol (Módulo de Miel y Trazabilidad Apícola)  
 **Institución:** Instituto Tecnológico de Tlaxiaco (TecNM)  
 **Equipo de Investigación:** Diego Sosa & Luis Alexis Morales (Equipo UMIZOOMI / eduScrum - Residencia Profesional)  
 **Organización Evaluada:** Unión de Productores de Miel "Flor de la Mixteca"  
@@ -68,7 +68,7 @@
 
 ---
 
-### 4. Soluciones Implementadas en Yucu Protocol
+### 4. Soluciones Implementadas en chann-pay-chann-pay-yucu-protocol
 * **Grabación de un solo toque (*Single Tap*):** Se eliminó la necesidad de mantener presionado el micrófono; un toque inicia la grabación y una onda sonora indica que está grabando.
 * **Modo Campo de Alto Contraste:** Tipografías grandes (18px títulos, 16px cuerpo) en negro sólido sobre fondo claro.
 * **Leyenda Explícita en el Sello:** *"Aval Técnico Universitario TecNM · Garantía de Miel 100% Pura"*, evitando escudos que parezcan fiscales.

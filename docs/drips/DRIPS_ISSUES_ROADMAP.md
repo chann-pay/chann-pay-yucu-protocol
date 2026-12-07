@@ -1,6 +1,6 @@
 > **Roadmap histórico (octubre de 2026). Las issues vigentes están en GitHub y en #152 ("Por dónde empezar").** La arquitectura vigente está en [ADR-005](../adr/ADR-005-INFRAESTRUCTURA-DE-ATESTACIONES.md) (atestaciones sobre Attest Protocol; `attestation_registry` es solo material de práctica) y [ADR-007](../adr/ADR-007-MOTOR-DE-ATESTACIONES-POR-VOZ.md) (motor de voz: la IA prepara, la persona firma; ningún oráculo emite ni certifica). Donde este documento los contradiga, mandan los ADR.
 
-# 💧 Yucu Protocol: Decentralized Attestation, AI Oracle & Trustless Work Escrow Roadmap
+# 💧 chann-pay-chann-pay-yucu-protocol: Decentralized Attestation, AI Oracle & Trustless Work Escrow Roadmap
 ### *Engineering Tasks & Milestones for Open-Source Contributors, Drips Network & Stellar Community Fund*
 
 * **Repository:** `Open-Hub-Tec/yucu`  
@@ -131,7 +131,7 @@
 * **Goal:** Enforces automated 8% secondary market resale royalties to female artisans and routes 2% to the collective community infrastructure fund (*Tequio Comunal*).
 
 ### 📌 Issue #28: `[US-403]` Protocol Registry & Consumer SDK: Verifiable Credential Showcase & B2B Buyer Settlement Portal
-* **Target Component:** `src/components/BuyerShowcaseScreen.tsx` & `@chann-pay-yucu-protocol/sdk`
+* **Target Component:** `src/components/BuyerShowcaseScreen.tsx` & `@chann-pay-chann-pay-yucu-protocol/sdk`
 * **Labels:** `sdk`, `b2b-portal`, `showcase`, `phase-4`
 * **Estimated Bounty:** 350 USDC / Drips Tier 2 (3–4 days)
 * **Goal:** Connects specialty coffee roasters, European importers, and ethical fashion boutiques directly with certified Tlaxiaco communities through verifiable on-chain audits.
@@ -175,7 +175,7 @@
 * **Labels:** `cultural-heritage`, `royalties`, `indigenous-rights`, `soroban`
 * **Goal:** Cumplimiento con la Ley Federal de Protección del Patrimonio Cultural de los Pueblos Indígenas (2022), registro del `WeaveGrammarDigest` y reparto irrevocable de regalías (8% artesana + 2% Tequio).
 
-### 📌 Issue #79: `[DevTools/Hooks]` Biblioteca de React Hooks (@chann-pay-yucu-protocol/react) y Widget Embebible `<YucuPassportBadge />`
+### 📌 Issue #79: `[DevTools/Hooks]` Biblioteca de React Hooks (@chann-pay-chann-pay-yucu-protocol/react) y Widget Embebible `<YucuPassportBadge />`
 * **Target Component:** `src/core/hooks/useYucuProtocol.ts` & `src/components/YucuPassportBadge.tsx`
 * **Labels:** `developer-tools`, `react`, `hooks`, `widgets`
 * **Goal:** Provee `useYucuAttestation`, `useYucuDigitalPassport`, el widget embebible para e-commerce (Shopify/WooCommerce) y el Gateway de APIs REST `/api/v1/protocol/*`.

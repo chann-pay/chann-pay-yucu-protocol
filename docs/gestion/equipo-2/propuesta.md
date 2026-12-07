@@ -1,7 +1,7 @@
 # Propuesta Final · Equipo 2 — Sprint 4
 
-**Módulo:** [#140 · Attestation specification with test vectors](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/140)  
-**Sub-issue:** [#209](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/209) · **Entrega:** 2026-11-16  
+**Módulo:** [#140 · Attestation specification with test vectors](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/140)  
+**Sub-issue:** [#209](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/209) · **Entrega:** 2026-11-16  
 **Organización:** Unión de Productores de Miel de San Juan Ñumí, Oaxaca · **eduScrum Master:** @LuisAlexisMorales
 
 > **Estado del borrador:** los campos entre corchetes se sustituyen con los datos reales antes de abrir el PR. Los integrantes aparecen solo con su `@usuario`; no se publican nombres de personas de la comunidad.
@@ -12,9 +12,9 @@ El módulo de atestaciones de Yucu (#140) necesita una especificación exacta pa
 
 ## Problema y contexto
 
-La organización necesita comprobar el origen de sus productos sin exponer a las personas que participan en las entrevistas. El consolidado público de validación ([Hito 1.3](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/ux-testing/HITO_1.3_VALIDACION_COMPRADORES.md)) registra 14 participantes: 11 compradores o consumidores y 3 estudiantes; el único SUS medido fue 55 (participantes con puntajes 70, 45 y 50), menor a la referencia 68. El propio consolidado advierte que no hay tiempos por tarea medidos con compradores reales y que hacen falta de 5 a 8 compradores reales en una siguiente ronda.
+La organización necesita comprobar el origen de sus productos sin exponer a las personas que participan en las entrevistas. El consolidado público de validación ([Hito 1.3](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/ux-testing/HITO_1.3_VALIDACION_COMPRADORES.md)) registra 14 participantes: 11 compradores o consumidores y 3 estudiantes; el único SUS medido fue 55 (participantes con puntajes 70, 45 y 50), menor a la referencia 68. El propio consolidado advierte que no hay tiempos por tarea medidos con compradores reales y que hacen falta de 5 a 8 compradores reales en una siguiente ronda.
 
-Cita anónima registrada en el trabajo de campo (rol y municipio, sin nombre): “prefiero ver de dónde viene el producto antes que dar mis datos de contacto”. Observación de campo: las fichas originales, audios y fotos se resguardan fuera del repositorio, conforme a [PRIVACIDAD.md](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/research/PRIVACIDAD.md). Por ello los esquemas de #140 prohíben campos de nombre, teléfono y coordenadas: la ubicación se expresa como código de municipio y la información sensible va en un hash con sal.
+Cita anónima registrada en el trabajo de campo (rol y municipio, sin nombre): “prefiero ver de dónde viene el producto antes que dar mis datos de contacto”. Observación de campo: las fichas originales, audios y fotos se resguardan fuera del repositorio, conforme a [PRIVACIDAD.md](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/research/PRIVACIDAD.md). Por ello los esquemas de #140 prohíben campos de nombre, teléfono y coordenadas: la ubicación se expresa como código de municipio y la información sensible va en un hash con sal.
 
 ## Objetivo SMART y alcance
 
@@ -37,7 +37,7 @@ Stellar aporta identificadores reproducibles, firmas en el dispositivo de la per
 
 **Qué es real:** contratos Soroban en testnet con pruebas, puertos definidos en `src/core/chain/`, ADR-005 y ADR-007 aceptados, documentación de campo anonimizada.  
 **Qué es demostración:** adaptadores simulados, catálogo con datos ficticios y respuestas de IA sin clave real.  
-**Qué está pendiente:** la implementación de #140 y las siguientes (#141, #142). Estado detallado en la tabla [“Qué es real y qué es simulado” del README](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/README.md#implementation-status).
+**Qué está pendiente:** la implementación de #140 y las siguientes (#141, #142). Estado detallado en la tabla [“Qué es real y qué es simulado” del README](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/README.md#implementation-status).
 
 ## Plan de trabajo y cronograma
 
@@ -73,12 +73,12 @@ La suma de horas por integrante debe igualar `[HORAS_TOTALES]`; el total debe co
 
 ## Evidencia y siguientes pasos
 
-- Bitácora de entrevistas anonimizada: [Hito 1.3](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/ux-testing/HITO_1.3_VALIDACION_COMPRADORES.md) y [reporte de 6 perfiles](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/ux-testing/buyer-validation-report.md).
-- Especificación de la issue: [#140](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/140) y decisiones [ADR-005](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/adr/ADR-005-INFRAESTRUCTURA-DE-ATESTACIONES.md) y [ADR-007](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/adr/ADR-007-MOTOR-DE-ATESTACIONES-POR-VOZ.md).
-- Repositorio: https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol.
+- Bitácora de entrevistas anonimizada: [Hito 1.3](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/ux-testing/HITO_1.3_VALIDACION_COMPRADORES.md) y [reporte de 6 perfiles](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/ux-testing/buyer-validation-report.md).
+- Especificación de la issue: [#140](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/140) y decisiones [ADR-005](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/adr/ADR-005-INFRAESTRUCTURA-DE-ATESTACIONES.md) y [ADR-007](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/adr/ADR-007-MOTOR-DE-ATESTACIONES-POR-VOZ.md).
+- Repositorio: https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol.
 - Carta de entendimiento: **pendiente de aprobación**. Estado documentado en `docs/gestion/equipo-2/carta.md`.
 - Siguientes pasos: 2026-11-24 revisión de la especificación con otro equipo; 2026-12-01 entrega en la Feria de Integración y pase de #140 a #141.
 
 ### Ética y datos personales
 
-Se aplica [PRIVACIDAD.md](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/research/PRIVACIDAD.md): solo roles y municipios, sin nombres, voces, fotos, teléfonos ni números de control. No se prometen ventas, ingresos ni certificaciones; Yucu es un prototipo en testnet y nadie custodia llaves o dinero de la organización.
+Se aplica [PRIVACIDAD.md](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/research/PRIVACIDAD.md): solo roles y municipios, sin nombres, voces, fotos, teléfonos ni números de control. No se prometen ventas, ingresos ni certificaciones; Yucu es un prototipo en testnet y nadie custodia llaves o dinero de la organización.

@@ -562,7 +562,7 @@ export const BotCardView: React.FC<BotCardViewProps> = ({
             </span>
             <div>
               <p className="text-[11px] font-black uppercase tracking-wider text-emerald-400">
-                Comprobante de Demostración · Yucu Protocol
+                Comprobante de Demostración · chann-pay-chann-pay-yucu-protocol
               </p>
               <h4 className="text-[15px] font-bold text-white leading-tight">
                 Folio #{folio}

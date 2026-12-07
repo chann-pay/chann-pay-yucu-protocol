@@ -1,7 +1,7 @@
 # 📋 Entrevistas de Levantamiento de Requisitos de Software
 
 **Organización:** Unión de Productores de Miel "Flor de la Mixteca" de San Juan Ñumí, Oaxaca  
-**Proyecto:** Sistema de Control de Producción, Inventario y Comercialización Apícola (Módulo Miel - Yucu Protocol)  
+**Proyecto:** Sistema de Control de Producción, Inventario y Comercialización Apícola (Módulo Miel - chann-pay-chann-pay-yucu-protocol)  
 **Institución:** Instituto Tecnológico de Tlaxiaco (TecNM) – Residencia Profesional / eduScrum  
 
 ---

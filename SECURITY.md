@@ -6,7 +6,7 @@ Yucu is a **prototype on Stellar testnet**. The contracts have not been audited 
 
 **Do not open a public issue.** Report it privately through GitHub:
 
-1. Go to the [Security tab](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/security) of this repository.
+1. Go to the [Security tab](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/security) of this repository.
 2. Click **Report a vulnerability** and describe the problem, the affected files or contracts, and how to reproduce it.
 
 The maintainers will acknowledge the report within 7 days and keep you informed until it is fixed. There is no bug bounty at this time.

@@ -1,6 +1,6 @@
 # Verificación del build de Attest Protocol v2 (#187)
 
-> **Fecha:** 23 de noviembre de 2026. **Issue:** [W55 / #187](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/187). **ADR:** [ADR-005, D10.6](../adr/ADR-005-INFRAESTRUCTURA-DE-ATESTACIONES.md).
+> **Fecha:** 23 de noviembre de 2026. **Issue:** [W55 / #187](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/187). **ADR:** [ADR-005, D10.6](../adr/ADR-005-INFRAESTRUCTURA-DE-ATESTACIONES.md).
 >
 > **Resultado: COINCIDE (`matches`).** El wasm desplegado en testnet se reconstruyó **byte por byte** desde `daccred/attestprotocol` en el commit `6a87b7be9d8d438c73c74109dc0601a446f8ea1f`, con Rust 1.97.1 y stellar CLI 27.1.0. El SHA-256 obtenido es `2b699bf3a0f8c2363bb0b296be8afcaffc424986dafe33a082a058c3fe0950a8`, igual al del contrato desplegado. Ese commit incluye las correcciones HAL-04 a HAL-09. Hizo falta **un solo intento**.
 

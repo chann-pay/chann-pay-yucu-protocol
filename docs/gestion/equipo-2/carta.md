@@ -1,7 +1,7 @@
 # Carta de entendimiento · Equipo 2 — Sprint 4
 
-**Sub-issue:** [#211](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/211)  
-**Módulo:** [#140 · Attestation specification with test vectors](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/140)
+**Sub-issue:** [#211](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/211)  
+**Módulo:** [#140 · Attestation specification with test vectors](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/140)
 
 > **BORRADOR PARA REVISIÓN CRUZADA.** Los campos entre corchetes se completan con datos reales. En el repo público solo aparecen roles y `@usuario`; la firma, el documento de representación y cualquier dato personal quedan en almacenamiento privado.
 
@@ -14,7 +14,7 @@ Los estudiantes **no firman a nombre del TecNM**. Esta carta se hace de buena fe
 
 ## Antecedentes y propósito
 
-En las sesiones de trabajo del Sprint 1 se registraron entrevistas anonimizadas con compradores y artesanas de la Mixteca. El consolidado público ([Hito 1.3](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/ux-testing/HITO_1.3_VALIDACION_COMPRADORES.md)) reporta 14 participantes (11 compradores o consumidores y 3 estudiantes) y un SUS de 55. Con esa evidencia, la propuesta final define el módulo de atestaciones (#140).
+En las sesiones de trabajo del Sprint 1 se registraron entrevistas anonimizadas con compradores y artesanas de la Mixteca. El consolidado público ([Hito 1.3](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/ux-testing/HITO_1.3_VALIDACION_COMPRADORES.md)) reporta 14 participantes (11 compradores o consumidores y 3 estudiantes) y un SUS de 55. Con esa evidencia, la propuesta final define el módulo de atestaciones (#140).
 
 **Propósito:** acordar la entrega de una especificación determinista de atestaciones, cinco esquemas sin datos personales y seis vectores de prueba, para que la organización pueda revisar el origen de sus productos sin exponer a las personas de la comunidad.
 
@@ -51,7 +51,7 @@ Queda escrito que este trabajo:
 
 ## Datos personales
 
-Solo se usarán el rol de la persona (por ejemplo, “la presidenta del comité”) y el código de municipio, con el fin de explicar el origen del producto y probar la demo. No se pedirán nombres, teléfonos, CURP, números de control, fotos ni grabaciones. La información sensible se representa con un hash con sal y se guarda en la cadena como una dirección o un código, nunca como nombre. Se aplica el [aviso de privacidad](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/research/PRIVACIDAD.md) y se pide consentimiento libre e informado antes de cualquier entrevista; la persona puede negarse sin consecuencias.
+Solo se usarán el rol de la persona (por ejemplo, “la presidenta del comité”) y el código de municipio, con el fin de explicar el origen del producto y probar la demo. No se pedirán nombres, teléfonos, CURP, números de control, fotos ni grabaciones. La información sensible se representa con un hash con sal y se guarda en la cadena como una dirección o un código, nunca como nombre. Se aplica el [aviso de privacidad](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/blob/main/docs/research/PRIVACIDAD.md) y se pide consentimiento libre e informado antes de cualquier entrevista; la persona puede negarse sin consecuencias.
 
 ## Propiedad intelectual e imagen
 

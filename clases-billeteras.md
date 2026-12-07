@@ -1,6 +1,6 @@
 # Wallet ports — UML class diagram
 
-This diagram documents the three wallet-port interfaces defined by Yucu Protocol and their exact method signatures.
+This diagram documents the three wallet-port interfaces defined by chann-pay-chann-pay-yucu-protocol and their exact method signatures.
 `WalletPort` is a TypeScript union of `DeviceWalletPort`, `CardWalletPort`, and `ExternalWalletPort`—it is **not** a superclass or UML inheritance hierarchy.
 `WalletKind` is a string-literal type alias that discriminates the three interfaces; `UnsignedTransaction` is the shared input to their `sign` methods.
 No port interface exposes a private-key field or returns a raw private key, and the Yucu server must not hold user private keys.

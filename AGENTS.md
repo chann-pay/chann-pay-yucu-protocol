@@ -4,7 +4,7 @@ Lee este archivo completo antes de escribir código. Aplica a Claude, Cursor, Co
 
 ## Qué es este proyecto
 
-Yucu Protocol: una PWA para que productores y artesanas de la Mixteca (Oaxaca) registren sus lotes, prueben su origen y vendan sin intermediarios, usando Stellar/Soroban. Lo desarrollan estudiantes del TecNM Campus Tlaxiaco a partir de issues de GitHub. Es un **prototipo**: la tabla "Qué es real y qué es simulado" del `README.md` dice el estado de cada módulo.
+chann-pay-chann-pay-yucu-protocol: una PWA para que productores y artesanas de la Mixteca (Oaxaca) registren sus lotes, prueben su origen y vendan sin intermediarios, usando Stellar/Soroban. Lo desarrollan estudiantes del TecNM Campus Tlaxiaco a partir de issues de GitHub. Es un **prototipo**: la tabla "Qué es real y qué es simulado" del `README.md` dice el estado de cada módulo.
 
 Arquitectura v2 (ADR-005 a ADR-007, aceptadas el 29 de octubre de 2026): la persona **habla o escribe** en un chat, la IA prepara un borrador y lo lee en voz alta, y la persona firma. El pasaporte del lote vive en `lot_passport`; las demás afirmaciones (origen comunitario, consentimiento, colaboración, entrega, pesaje) son atestaciones en **Attest Protocol**, con el índice y las reglas de Yucu encima. Yucu no despliega un registro de atestaciones propio.
 
@@ -64,7 +64,7 @@ sudo apt update && sudo apt install -y git curl build-essential
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
 source ~/.bashrc
 nvm install 22 && nvm alias default 22
-git clone https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol.git && cd chann-pay-yucu-protocol
+git clone https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol.git && cd chann-pay-chann-pay-yucu-protocol
 npm ci
 
 # Solo para contracts/

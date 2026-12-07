@@ -6,7 +6,7 @@
 > **Consequences:** This removes custody of keys and funds, the biggest legal and security risk, and gives every flow one testable pattern. Trade-offs: recovery, losing phone and card means losing access; PIN signing must stay clear for older users; dependence on the Trustless Work API; and XLM costs for sponsoring fees and reserves, limited per account.
 * **Estado:** Aceptada
 * **Fecha:** 26 de octubre de 2026
-* **Decide:** Mantenedores de Yucu Protocol (Open Hub TecNM, Tlaxiaco)
+* **Decide:** Mantenedores de chann-pay-chann-pay-yucu-protocol (Open Hub TecNM, Tlaxiaco)
 * **Relación:** Confirma [ADR-001](./ADR-001-TRUSTLESS-WORK-ESCROW.md) (Trustless Work como escrow) y la complementa con el modelo de firma.
 
 ---

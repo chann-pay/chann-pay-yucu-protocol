@@ -63,7 +63,7 @@ Si una persona compradora lee "certificado por IA", cree que alguien respondió 
 
 ### Objetivo
 
-**Para el 11 de diciembre de 2026**, el Equipo 5 abrirá y llevará a revisión un PR en `Open-Hub-Tec/chann-pay-yucu-protocol` con `Resolves #168`, en el que **0 resultados de IA** aparezcan como certificados (`grep -rn "CERTIFIED" src/` sin resultados de IA), **el 100 %** de los resultados de `YucuAgentSwarm` y `RaizAIOracles` lleven `source: 'simulated'`, haya **al menos 1 prueba positiva y 1 negativa nuevas**, y `npm run lint`, `npm test` y `npm run build` pasen. El trabajo costará **36 h y $5,700 MXN**, y se mostrará funcionando en la Feria de Integración del **1 de diciembre**.
+**Para el 11 de diciembre de 2026**, el Equipo 5 abrirá y llevará a revisión un PR en `Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol` con `Resolves #168`, en el que **0 resultados de IA** aparezcan como certificados (`grep -rn "CERTIFIED" src/` sin resultados de IA), **el 100 %** de los resultados de `YucuAgentSwarm` y `RaizAIOracles` lleven `source: 'simulated'`, haya **al menos 1 prueba positiva y 1 negativa nuevas**, y `npm run lint`, `npm test` y `npm run build` pasen. El trabajo costará **36 h y $5,700 MXN**, y se mostrará funcionando en la Feria de Integración del **1 de diciembre**.
 
 | Letra | Cómo se cumple |
 |---|---|
@@ -265,10 +265,10 @@ Dos riesgos altos (R1 y R2) → **reserva del 15 %**, como en la receta del Spri
 | Objetivo SMART, estimación y dictamen | https://github.com/SistemasTecTlaxiaco/gestion-de-proyectos-de-software-documento-smart-group-5 (privado, del curso) | ✅ |
 | Matriz de riesgos | https://github.com/SistemasTecTlaxiaco/gestion-de-proyectos-de-software-matriz-de-riesgos-group-5 (privado, del curso) | ✅ |
 | Tablero del equipo | Project de GitHub del Sprint 3 | ✅ |
-| Observación del código del módulo | https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/168 y sección 2 de este documento | ✅ |
-| Prototipo | https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol (tabla de estado en el [README](../../../README.md#implementation-status)) | 🟡 Demostración |
-| Plan de informe a la organización | https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/219 | ⬜ En preparación |
-| Carta de entendimiento | https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/220 | ⬜ Borrador en preparación; se leerá al Comité antes del 1 de diciembre |
+| Observación del código del módulo | https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/168 y sección 2 de este documento | ✅ |
+| Prototipo | https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol (tabla de estado en el [README](../../../README.md#implementation-status)) | 🟡 Demostración |
+| Plan de informe a la organización | https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/219 | ⬜ En preparación |
+| Carta de entendimiento | https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/220 | ⬜ Borrador en preparación; se leerá al Comité antes del 1 de diciembre |
 
 ### Ética y datos personales
 
