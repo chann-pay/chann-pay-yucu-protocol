@@ -3,7 +3,7 @@
 **Proyecto:** Yucu Protocol  
 **Equipo:** Equipo 2 — Equipo de Luis (**EQUIPO LUIS**)  
 **Sprint:** Sprint 4  
-**Repositorio:** Open-Hub-Tec/yucu-protocol  
+**Repositorio:** Open-Hub-Tec/chann-pay-yucu-protocol  
 **Issues relacionadas:** #198, #209 y #210  
 **Estado:** borrador; canales, responsables y calendario por confirmar
 

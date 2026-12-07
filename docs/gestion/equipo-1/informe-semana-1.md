@@ -10,7 +10,7 @@
 
 | Entregable (cronograma de la propuesta) | Planeado para | Estado | Evidencia |
 |---|---|---|---|
-| E1 · `PayoutPort` (#112) | 2026-11-13 | ✅ Terminado | PR [#239](https://github.com/Open-Hub-Tec/yucu-protocol/pull/239), fusionado el 2026-11-13 |
+| E1 · `PayoutPort` (#112) | 2026-11-13 | ✅ Terminado | PR [#239](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/pull/239), fusionado el 2026-11-13 |
 | E2 · Propuesta final (#206) | 2026-11-16 | 🟡 En curso: secciones escritas; falta la revisión del equipo | Rama `docs/issue-197-gestion-equipo-1` |
 | E3 · Plan de informe (#207) | 2026-11-17 | 🟡 En curso | Rama `docs/issue-197-gestion-equipo-1` |
 | E4 · Borrador de carta (#208) | 2026-11-17 | 🟡 En curso | Rama `docs/issue-197-gestion-equipo-1` |

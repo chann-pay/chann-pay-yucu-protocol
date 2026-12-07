@@ -1,6 +1,6 @@
 # Yucu Attestation Interoperability Specification (v1 draft)
 
-**Scope:** Yucu `value`, public schema manifests and optional resolver-index conventions. **Issue:** [#140](https://github.com/Open-Hub-Tec/yucu-protocol/issues/140). The index contract is implemented separately in #162; this document does **not** claim it has been deployed.
+**Scope:** Yucu `value`, public schema manifests and optional resolver-index conventions. **Issue:** [#140](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/140). The index contract is implemented separately in #162; this document does **not** claim it has been deployed.
 
 ## 1. Architecture and source of authority
 

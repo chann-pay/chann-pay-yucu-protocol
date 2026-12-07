@@ -1,3 +1,5 @@
+# chann-pay-yucu-protocol
+
 # 📋 Field Pain Validation Sheet: INTERVIEW #01
 
 ## 1. General Info
@@ -42,14 +44,14 @@
 
 ## 5. Audio & Video Testimony
 - **Video File (MP4):** kept in the team's private archive (`.investigacion_privada/`), see [`PRIVACIDAD.md`](../../PRIVACIDAD.md)
-  - *Content: The producer introduces herself, explains her family trajectory and the origin of cacao and varieties she elaborates*
+ - *Content: The producer introduces herself, explains her family trajectory and the origin of cacao and varieties she elaborates*
 
 ---
 
 ## 6. Key Findings & Insights
-✅ **Positive:** The producer has established a direct sales model without predatory intermediaries  
-✅ **Strong:** 30+ years of experience and multigenerational expertise  
-⚠️ **Data Gap:** Complete economic breakdown needed to validate against market exploitation  
+✅ **Positive:** The producer has established a direct sales model without predatory intermediaries
+✅ **Strong:** 30+ years of experience and multigenerational expertise
+⚠️ **Data Gap:** Complete economic breakdown needed to validate against market exploitation
 
 ---
 

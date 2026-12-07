@@ -68,7 +68,7 @@ Attest Protocol es la base: guarda, revoca y valida, con un contrato auditado qu
 
 ## 8. Un solo repositorio: dónde va cada cosa
 
-`yucu-protocol` ya es un monorepo: la PWA, el servidor y los contratos viven juntos. Se mantiene así, sin reorganizar carpetas por ahora (decisión del 29 de octubre de 2026).
+`chann-pay-yucu-protocol` ya es un monorepo: la PWA, el servidor y los contratos viven juntos. Se mantiene así, sin reorganizar carpetas por ahora (decisión del 29 de octubre de 2026).
 
 **Por qué un solo repositorio**
 * Drips Wave aprueba cada repositorio por separado y un repositorio rechazado no se puede volver a postular. Separar piezas sería arriesgar esa aprobación y repartir el historial de los estudiantes.
@@ -82,12 +82,12 @@ Attest Protocol es la base: guarda, revoca y valida, con un contrato auditado qu
 **Dónde va lo nuevo**
 
 ```
-yucu-protocol/
-├── src/            PWA y entradas de Vite (verificar, consola, impacto). No se mueve.
-├── server.ts       Servidor. No se mueve.
-├── contracts/      Workspace de Cargo. El índice y las reglas de atestaciones (ADR-005, D2 y D5) entran aquí.
-└── packages/       Solo cuando algo se publique para otros proyectos (por ejemplo, un SDK en npm),
-                    con npm workspaces, que ya trae Node.
+chann-pay-yucu-protocol/
+├── src/ PWA y entradas de Vite (verificar, consola, impacto). No se mueve.
+├── server.ts Servidor. No se mueve.
+├── contracts/ Workspace de Cargo. El índice y las reglas de atestaciones (ADR-005, D2 y D5) entran aquí.
+└── packages/ Solo cuando algo se publique para otros proyectos (por ejemplo, un SDK en npm),
+ con npm workspaces, que ya trae Node.
 ```
 
 **Cuándo revisar esta decisión:** cuando se publique el primer paquete en npm, cuando haya más de un servidor, o cuando el CI tarde tanto que convenga correr solo lo que cambió. Si el índice o el motor necesitan su propio repositorio para que otros los adopten (ADR-005, pregunta 6; ADR-007, pregunta 4), se separa con `git subtree split`, que conserva el historial y los commits de los estudiantes.
@@ -99,6 +99,6 @@ The architecture has six layers: people, apps, ports, prepare-and-sign, Stellar,
 
 On Stellar: escrow through Trustless Work, lot passports, and attestation records stored on-chain. Off-chain: fiat payments in pesos directly to the artisan, the attestation index, Yucu's rules, and the voice/text attestation engine.
 
-An open assumption is whether the public verifier and issuer console are separate apps from the artisan's PWA, or a single PWA with roles. Currently they share `src/core/` as Vite entries (`verificar.html`, `consola.html`, `impacto.html`) in one monorepo (`yucu-protocol`).
+An open assumption is whether the public verifier and issuer console are separate apps from the artisan's PWA, or a single PWA with roles. Currently they share `src/core/` as Vite entries (`verificar.html`, `consola.html`, `impacto.html`) in one monorepo (`chann-pay-yucu-protocol`).
 
 New pieces include `AttestationPort`, a public verifier, an issuer console, and Yucu's index and rules built on top of Attest Protocol (audited, external). Attestations use Attest Protocol as a base, not a custom registry. The system follows a "prepare on server, sign on phone, send via port" pattern, with no custodial keys.

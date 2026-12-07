@@ -7,7 +7,7 @@ import json
 import time
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-REPO = "Open-Hub-Tec/yucu-protocol"
+REPO = "Open-Hub-Tec/chann-pay-yucu-protocol"
 
 headers = {
     "Authorization": f"token {TOKEN}",
@@ -83,7 +83,7 @@ Ethereum Attestation Service (EAS) genera **State Bloat crónico**: almacenar da
 
 ---
 ### 📚 Referencias
-* [docs/standards/YUCU_RWA_ATTESTATION_SPEC.md](https://github.com/Open-Hub-Tec/yucu-protocol/blob/main/docs/standards/YUCU_RWA_ATTESTATION_SPEC.md)"""
+* [docs/standards/YUCU_RWA_ATTESTATION_SPEC.md](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/standards/YUCU_RWA_ATTESTATION_SPEC.md)"""
     },
     {
         "title": "[AI/Oracles]: Enjambre de 6 Agentes Autónomos de Atestación Multimodal (YucuAgentSwarm)",
@@ -120,7 +120,7 @@ A partir de 2026/2027, el reglamento europeo **ESPR (Ecodesign for Sustainable P
 
 ---
 ### 📚 Documentación
-* [docs/standards/YUCU_RWA_ATTESTATION_SPEC.md](https://github.com/Open-Hub-Tec/yucu-protocol/blob/main/docs/standards/YUCU_RWA_ATTESTATION_SPEC.md)"""
+* [docs/standards/YUCU_RWA_ATTESTATION_SPEC.md](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/blob/main/docs/standards/YUCU_RWA_ATTESTATION_SPEC.md)"""
     },
     {
         "title": "[Cultural/IP]: Escudo de Propiedad Intelectual Colectiva Indígena y Regalías Perpetuas (8% + 2% Tequio)",
@@ -139,7 +139,7 @@ En cumplimiento con la **Ley Federal de Protección del Patrimonio Cultural de l
 - [x] Cero comisiones a intermediarios depredadores."""
     },
     {
-        "title": "[DevTools/Hooks]: Biblioteca de React Hooks (@yucu-protocol/react) y Widget Embebible <YucuPassportBadge />",
+        "title": "[DevTools/Hooks]: Biblioteca de React Hooks (@chann-pay-yucu-protocol/react) y Widget Embebible <YucuPassportBadge />",
         "labels": ["developer-tools", "react", "hooks", "widgets"],
         "body": """## 📦 Herramientas de Integración para Plataformas Externas
 

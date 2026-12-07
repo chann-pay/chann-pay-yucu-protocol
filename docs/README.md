@@ -1,3 +1,5 @@
+# chann-pay-yucu-protocol
+
 # 📚 Technical Documentation Index: Yucu Protocol
 ### *Instituto Tecnológico de Tlaxiaco (TecNM) • Stellar & Soroban • Drips Network*
 
@@ -71,5 +73,5 @@ Welcome to the technical documentation hub for **Yucu Protocol**. To maintain a 
 * [**`STUDENT_RESEARCH_PITCH_DECK.md`**](./STUDENT_RESEARCH_PITCH_DECK.md): Official 14-slide presentation deck with student research brigades, field pain data, and UX audits (English).
 * [**`PRESENTACION_PITCH_DECK_ESTUDIANTES.md`**](./PRESENTACION_PITCH_DECK_ESTUDIANTES.md): Guía completa de diapositivas con datos duros de los estudiantes, testimonios y métricas de campo (Español).
 * **Descarga de archivos PowerPoint 16:9:**
-  * 🇬🇧 [Raiz_Protocol_Stellar_PitchDeck.pptx](../public/Raiz_Protocol_Stellar_PitchDeck.pptx)
-  * 🇪🇸 [Raiz_Protocol_Presentacion_Oficial.pptx](../public/Raiz_Protocol_Presentacion_Oficial.pptx)
+ * 🇬🇧 [Raiz_Protocol_Stellar_PitchDeck.pptx](../public/Raiz_Protocol_Stellar_PitchDeck.pptx)
+ * 🇪🇸 [Raiz_Protocol_Presentacion_Oficial.pptx](../public/Raiz_Protocol_Presentacion_Oficial.pptx)

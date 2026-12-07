@@ -1,6 +1,6 @@
 # 🎓 Guía para estudiantes del TecNM: cómo resolver una issue en Yucu Protocol
 
-Bienvenido/a a **Yucu Protocol** (`Open-Hub-Tec/yucu-protocol`). Aquí la persona **habla o escribe** en un chat, la IA prepara un borrador y lo lee en voz alta, y la persona firma. Las pruebas quedan en Stellar: el pasaporte del lote en `lot_passport` y las demás atestaciones en Attest Protocol. Todo es un prototipo en **testnet**.
+Bienvenido/a a **Yucu Protocol** (`Open-Hub-Tec/chann-pay-yucu-protocol`). Aquí la persona **habla o escribe** en un chat, la IA prepara un borrador y lo lee en voz alta, y la persona firma. Las pruebas quedan en Stellar: el pasaporte del lote en `lot_passport` y las demás atestaciones en Attest Protocol. Todo es un prototipo en **testnet**.
 
 Esta guía explica el proceso. Las reglas que no se rompen están en [`AGENTS.md`](../../AGENTS.md) y mandan sobre esta guía.
 
@@ -8,7 +8,7 @@ Esta guía explica el proceso. Las reglas que no se rompen están en [`AGENTS.md
 
 ## 1. Elige tu issue
 
-1. Abre la issue fijada **"Por dónde empezar (estudiantes)"** ([#152](https://github.com/Open-Hub-Tec/yucu-protocol/issues/152)). Dice qué issues se pueden empezar ya y cuáles esperan a otras.
+1. Abre la issue fijada **"Por dónde empezar (estudiantes)"** ([#152](https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol/issues/152)). Dice qué issues se pueden empezar ya y cuáles esperan a otras.
 2. Lee la issue completa, **incluidos los recuadros del principio**: donde un recuadro contradice el texto de abajo, manda el recuadro.
 3. Pide que te la asignen **antes** de escribir código (un equipo por issue). En el comentario basta con tu usuario de GitHub y tu equipo. **No escribas tu número de control, tu teléfono ni datos de otras personas** (regla 5).
 

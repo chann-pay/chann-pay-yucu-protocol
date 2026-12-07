@@ -22,7 +22,7 @@ To update the **About** section on [github.com/Open-Hub-Tec/yucu](https://github
 
 #### 2. Website
 ```text
-https://yucu-protocol.vercel.app
+https://chann-pay-yucu-protocol.vercel.app
 ```
 
 ---

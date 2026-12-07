@@ -64,7 +64,7 @@ sudo apt update && sudo apt install -y git curl build-essential
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
 source ~/.bashrc
 nvm install 22 && nvm alias default 22
-git clone https://github.com/Open-Hub-Tec/yucu-protocol.git && cd yucu-protocol
+git clone https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol.git && cd chann-pay-yucu-protocol
 npm ci
 
 # Solo para contracts/

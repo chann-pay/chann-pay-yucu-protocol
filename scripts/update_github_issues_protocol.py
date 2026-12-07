@@ -408,7 +408,7 @@ ISSUES_DATA = [
 
 ### 🏛️ Protocol Architecture Role
 * **Layer:** Layer 3 / 5 - Public Verification Showcase & B2B Settlement Portal
-* **Component:** `src/components/BuyerShowcaseScreen.tsx` & `@yucu-protocol/sdk`
+* **Component:** `src/components/BuyerShowcaseScreen.tsx` & `@chann-pay-yucu-protocol/sdk`
 * **Target Delivery:** Sprint 4 (November 16 – November 22, 2026)
 
 ---
@@ -423,7 +423,7 @@ ISSUES_DATA = [
 ### 📜 Technical Specifications
 * **Verifiable Registry:** Public audit explorer displaying the Stellar ledger transaction hash, Soroban contract addresses, and raw attestation digests.
 * **Direct Cart & Order Flow:** Multi-lot purchasing with currency toggling (MXN, USDC, EURC).
-* **SDK Binding:** Enables external websites and roaster e-commerce stores to query lot availability and attestation validity via `@yucu-protocol/sdk`.
+* **SDK Binding:** Enables external websites and roaster e-commerce stores to query lot availability and attestation validity via `@chann-pay-yucu-protocol/sdk`.
 
 ---
 

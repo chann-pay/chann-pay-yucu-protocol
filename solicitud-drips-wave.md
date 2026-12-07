@@ -1,6 +1,6 @@
 # Solicitud Drips Wave: diagrama de clases del puerto de cobros (Yucu)
 
-Guía y borrador de solicitud para la issue «Draw a class diagram of the payout port and its data» del repositorio Open-Hub-Tec/yucu-protocol (Good first issue · design · sin código · complejidad trivial · 100 pts).
+Guía y borrador de solicitud para la issue «Draw a class diagram of the payout port and its data» del repositorio Open-Hub-Tec/chann-pay-yucu-protocol (Good first issue · design · sin código · complejidad trivial · 100 pts).
 
 ## 1. Cómo se aplica
 
@@ -77,5 +77,5 @@ No drawing-tool project files are included.
 
 ## 6. Fuente
 
-- `CONTRIBUTING.md`, sección «Applying through Drips Wave», del repositorio Open-Hub-Tec/yucu-protocol.
+- `CONTRIBUTING.md`, sección «Applying through Drips Wave», del repositorio Open-Hub-Tec/chann-pay-yucu-protocol.
 - Texto de la issue.
