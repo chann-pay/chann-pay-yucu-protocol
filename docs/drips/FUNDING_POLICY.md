@@ -1,6 +1,6 @@
 # Funding policy
 
-This file says who receives money for work on chann-pay-chann-pay-yucu-protocol, and who does not. It replaces `drips.config.json` and `.github/FUNDING.yml`, which were removed (see [What changed](#what-changed)).
+This file says who receives money for work on chann-pay-yucu-protocol, and who does not. It replaces `drips.config.json` and `.github/FUNDING.yml`, which were removed (see [What changed](#what-changed)).
 
 ## Drips Wave rewards
 

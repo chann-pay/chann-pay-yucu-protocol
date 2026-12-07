@@ -4,7 +4,7 @@ Este documento describe la base de datos fuera de la cadena: qué tablas hay, qu
 
 > **English summary.**
 >
-> **Purpose:** This document explains how chann-pay-chann-pay-yucu-protocol stores data outside the Stellar blockchain. It describes the database tables, the information they contain, who can write to them, and which data must never be stored. The database supports application features while keeping the blockchain as the main source of truth.
+> **Purpose:** This document explains how chann-pay-yucu-protocol stores data outside the Stellar blockchain. It describes the database tables, the information they contain, who can write to them, and which data must never be stored. The database supports application features while keeping the blockchain as the main source of truth.
 >
 > **Main rules:** The database only stores the minimum information needed to operate the application. Stellar remains the source of truth for lots, payments, and attestations. The database may keep copies of blockchain information for faster reading, but these copies must follow the information recorded on the network.
 >
@@ -14,7 +14,7 @@ Este documento describe la base de datos fuera de la cadena: qué tablas hay, qu
 >
 > Product photos are stored outside PostgreSQL. The phone removes photo metadata before calculating the SHA-256 hash. The server checks the hash and rejects photos with GPS information.
 >
-> **Where it applies:** These rules apply to the chann-pay-chann-pay-yucu-protocol application, its server, database tables, photo storage, migrations, and development environments. They cover local development, CI tests, Vercel previews, and Production. Database changes must follow the migration rules, and personal data must not be copied between environments.
+> **Where it applies:** These rules apply to the chann-pay-yucu-protocol application, its server, database tables, photo storage, migrations, and development environments. They cover local development, CI tests, Vercel previews, and Production. Database changes must follow the migration rules, and personal data must not be copied between environments.
 >
 > Some decisions are still pending, including shipping addresses, artisan name visibility, data retention periods, and the database region. These decisions must follow the project's privacy and architecture guidelines.
 

@@ -1,6 +1,6 @@
 # 📘 Manual de Vuelo: Conceptos y Comandos Clave para Estudiantes TecNM
 
-Este manual rápido explica en lenguaje claro y directo los términos y herramientas que usamos a diario en **chann-pay-chann-pay-yucu-protocol**.
+Este manual rápido explica en lenguaje claro y directo los términos y herramientas que usamos a diario en **chann-pay-yucu-protocol**.
 
 ---
 

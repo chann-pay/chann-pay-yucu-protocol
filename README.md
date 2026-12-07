@@ -1,17 +1,17 @@
 <div align="center">
-# chann-pay-chann-pay-yucu-protocol
+# chann-pay-yucu-protocol
 **Speak, confirm, sign: voice-first attestations and non-custodial payments for artisans and smallholder producers of the Mixteca region of Oaxaca, built on Stellar, Soroban and Attest Protocol.**
-[![CI](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/actions/workflows/ci.yml/badge.svg)](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/actions/workflows/ci.yml)
+[![CI](https://github.com/chann-pay/chann-pay-yucu-protocol/actions/workflows/ci.yml/badge.svg)](https://github.com/chann-pay/chann-pay-yucu-protocol/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
 [![Network: Stellar testnet](https://img.shields.io/badge/Stellar-testnet%20only-black.svg?logo=stellar)](./contracts/deployments/testnet.json)
 [![Status: prototype](https://img.shields.io/badge/status-prototype-orange.svg)](#implementation-status)
-[![Demo: Vercel](https://img.shields.io/badge/demo-simulated%20data-black.svg?logo=vercel)](https://chann-pay-chann-pay-yucu-protocol.vercel.app)
+[![Demo: Vercel](https://img.shields.io/badge/demo-simulated%20data-black.svg?logo=vercel)](https://chann-pay-yucu-protocol.vercel.app)
 [![Drips: Stellar Wave](https://img.shields.io/badge/Drips-Stellar%20Wave-1D76DB.svg)](https://www.drips.network/wave/stellar)
 [What it is](#what-yucu-is) · [Principles](#design-principles) · [Voice and text](#from-voice-to-a-signed-attestation) · [How it works](#how-it-works) · [Architecture](#architecture) · [Status](#implementation-status) · [Roadmap](#roadmap) · [Quickstart](#quickstart) · [Contributing](#contributing) · [Docs](#documentation)
 </div>
 > **Prototype.** Yucu runs on Stellar **testnet** only. The contracts have not been audited, no fees are charged, and several modules are still simulated. The [status table](#implementation-status) says exactly what is real.
 >
-> **Demo:** [chann-pay-chann-pay-yucu-protocol.vercel.app](https://chann-pay-chann-pay-yucu-protocol.vercel.app), with invented data only. The server (`/api`) is not deployed yet ([#170](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/170)), so AI features do not answer there. Every pull request gets its own preview link.
+> **Demo:** [chann-pay-yucu-protocol.vercel.app](https://chann-pay-yucu-protocol.vercel.app), with invented data only. The server (`/api`) is not deployed yet ([#170](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/170)), so AI features do not answer there. Every pull request gets its own preview link.
 **At a glance (November 2026)**
 | | |
 |---|---|
@@ -19,7 +19,7 @@
 | Open development | 74 merged pull requests from 26 contributors; every pull request runs CI and an automated check of the project rules |
 | Documented decisions | 8 architecture decision records ([`docs/adr/`](./docs/adr/)) and 100+ open issues with acceptance criteria |
 | Grounded in the field | Interviews with artisans, a honey producers' union and 14 buyers in the Mixteca ([`docs/research/`](./docs/research/)) |
-| Education | Used as the real project of 's software project management course; student teams work from issues, branches and reviewed PRs |
+| Education | Used as the real project of software project management course; student teams work from issues, branches and reviewed PRs |
 | Course work | Issues are grouped by module so each student team becomes expert in one part of the code; issues labeled `open-to-all` are open to any contributor ([how to contribute](#contributing)) |
 ---
 ## What Yucu is
@@ -75,19 +75,19 @@ Limits, stated plainly: Spanish first; Mixtec (Tu'un Savi) is under evaluation i
 ### Who signs what
 | Actor | Role | Signs with |
 |---|---|---|
-| **Artisan** | Registers her lots, receives and releases payments, cashes out | Her phone (non-exportable key + PIN) or her QR card on a promoter phone ([#91](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/91), [#117](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/117)) |
+| **Artisan** | Registers her lots, receives and releases payments, cashes out | Her phone (non-exportable key + PIN) or her QR card on a promoter phone ([#91](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/91), [#117](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/117)) |
 | **Certifier** | Co-signs the lot registration | Their own account (ADR-003 D6) |
 | **Community group** | Accompanies registration, marks orders as shipped, seals heritage items | Its own account; **never receives sales money** |
-| **Buyer** | Pays; approves delivery in a protected purchase | Their own wallet, e.g. Freighter ([#115](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/115)) |
-| **Dispute resolver** | Decides disputed escrows | A trusted third party, never Yucu ([#103](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/103)) |
+| **Buyer** | Pays; approves delivery in a protected purchase | Their own wallet, e.g. Freighter ([#115](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/115)) |
+| **Dispute resolver** | Decides disputed escrows | A trusted third party, never Yucu ([#103](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/103)) |
 | **Yucu server** | Prepares unsigned transactions, runs the AI that drafts, stores off-chain data | **No keys, no funds** |
 ### Where the money goes
 | Situation | Path | On Stellar |
 |---|---|---|
 | **Buyer in Mexico** | Pays the artisan directly in pesos (SPEI or cash on delivery) | Only the lot passport |
 | **Buyer abroad (protected purchase)** | USDC from the buyer wallet → [Trustless Work](https://trustlesswork.com) escrow → released to the artisan own account → cash-out in pesos | Passport + escrow |
-| **Cash-out in pesos** | Behind a single `PayoutPort` ([#112](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/112)): cash at a local agent shop (MicoPay, in development), SPEI for artisans with RFC and a bank account (Etherfuse, with on-device data checks and assisted onboarding: [#145](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/145), [#146](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/146)); MoneyGram Ramps and Pago46 are being evaluated | Withdrawal signed by the artisan |
-| **Resale of a piece** | Through `perpetual_royalties`: royalty to the artisan and Tequio to a community account. Only a resale that pays the royalty transfers ownership in the passport ([#110](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/110), [#137](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/137)) | Royalty payment + new owner |
+| **Cash-out in pesos** | Behind a single `PayoutPort` ([#112](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/112)): cash at a local agent shop (MicoPay, in development), SPEI for artisans with RFC and a bank account (Etherfuse, with on-device data checks and assisted onboarding: [#145](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/145), [#146](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/146)); MoneyGram Ramps and Pago46 are being evaluated | Withdrawal signed by the artisan |
+| **Resale of a piece** | Through `perpetual_royalties`: royalty to the artisan and Tequio to a community account. Only a resale that pays the royalty transfers ownership in the passport ([#110](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/110), [#137](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/137)) | Royalty payment + new owner |
 The default protected purchase has **one milestone**: the group marks it shipped, the buyer approves, and the artisan releases the payment to herself. Platform fees go to a legally constituted entity, and **no fee will be charged on mainnet** before a tax and legal review ([questions](./docs/sostenibilidad/PREGUNTAS_CONTADOR_Y_ABOGADO.md)).
 ---
 ## Architecture
@@ -95,21 +95,21 @@ The default protected purchase has **one milestone**: the group marks it shipped
 The apps talk **only to the ports** in [`src/core/chain/ports.ts`](./src/core/chain/ports.ts). No component imports `@stellar/stellar-sdk` or calls Trustless Work directly.
 | Port | Responsibility | Real implementation |
 |---|---|---|
-| `WalletPort` | Device key, QR card or external wallet (`kind`) | [#91](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/91), [#117](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/117), [#115](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/115) |
-| `LotRegistryPort` | Register and read lot passports | [#92](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/92), [#93](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/93) |
-| `EscrowPort` | Protected purchase on Trustless Work | [#96](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/96) |
-| `PayoutPort` | Cash-out in pesos | [#112](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/112), [#114](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/114), [#145](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/145), [#146](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/146) |
-| `AttestationPort` | Issue, revoke, verify and list attestations on Attest Protocol and the Yucu index | [#141](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/141) (design in ADR-005) |
+| `WalletPort` | Device key, QR card or external wallet (`kind`) | [#91](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/91), [#117](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/117), [#115](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/115) |
+| `LotRegistryPort` | Register and read lot passports | [#92](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/92), [#93](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/93) |
+| `EscrowPort` | Protected purchase on Trustless Work | [#96](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/96) |
+| `PayoutPort` | Cash-out in pesos | [#112](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/112), [#114](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/114), [#145](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/145), [#146](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/146) |
+| `AttestationPort` | Issue, revoke, verify and list attestations on Attest Protocol and the Yucu index | [#141](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/141) (design in ADR-005) |
 Each port has a demo implementation ([`SimulatedChain.ts`](./src/core/chain/SimulatedChain.ts)) so the UI can be built before the real one exists. More diagrams, including the signing flow and the money flow, are in [`docs/arquitectura/`](./docs/arquitectura/README.md).
 ### Server and database
-The Express server ([`server.ts`](./server.ts)) prepares unsigned transactions, talks to providers that need a secret key (Gemini, Trustless Work, Etherfuse) and stores what does not belong on chain. Teams follow two guides: [`SERVIDOR.md`](./docs/arquitectura/SERVIDOR.md) (one route file per area, one error format, no important state in memory, tests without external calls) and [`BASE_DE_DATOS.md`](./docs/arquitectura/BASE_DE_DATOS.md) (PostgreSQL tables, what is **never** stored, photos stripped of GPS before hashing). People are `G…` addresses: no names, phones or IDs. Login is a signed challenge (SEP-10), with no passwords ([#157](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/157)). Deployment to Vercel with a preview per PR: [#170](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/170).
+The Express server ([`server.ts`](./server.ts)) prepares unsigned transactions, talks to providers that need a secret key (Gemini, Trustless Work, Etherfuse) and stores what does not belong on chain. Teams follow two guides: [`SERVIDOR.md`](./docs/arquitectura/SERVIDOR.md) (one route file per area, one error format, no important state in memory, tests without external calls) and [`BASE_DE_DATOS.md`](./docs/arquitectura/BASE_DE_DATOS.md) (PostgreSQL tables, what is **never** stored, photos stripped of GPS before hashing). People are `G…` addresses: no names, phones or IDs. Login is a signed challenge (SEP-10), with no passwords ([#157](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/157)). Deployment to Vercel with a preview per PR: [#170](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/170).
 ### Attestations
 | Layer | What | Issues |
 |---|---|---|
 | Base | Attest Protocol (audited; v2 on mainnet and testnet, v3 with Yucu changes) | [daccred/attestprotocol#126–#129](https://github.com/daccred/attestprotocol/issues/126) |
-| Yucu index and rules | Soroban *resolvers*: lists, counters, consent, co-signing | [#162](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/162), [#163](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/163) |
-| Specification and manifests | Field format, manifests, test vectors | [#140](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/140) |
-| Engine | AI port, extractor, read-back, conversational verifier, MCP | [#154](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/154), [#155](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/155), [#164](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/164), [#165](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/165), [#166](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/166) |
+| Yucu index and rules | Soroban *resolvers*: lists, counters, consent, co-signing | [#162](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/162), [#163](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/163) |
+| Specification and manifests | Field format, manifests, test vectors | [#140](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/140) |
+| Engine | AI port, extractor, read-back, conversational verifier, MCP | [#154](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/154), [#155](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/155), [#164](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/164), [#165](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/165), [#166](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/166) |
 ### Smart contracts
 Soroban contracts in Rust, in a single workspace under [`contracts/`](./contracts/). Deployed on **testnet** on 2026-10-26 (IDs in [`testnet.json`](./contracts/deployments/testnet.json)).
 | Contract | Purpose | Testnet ID |
@@ -118,7 +118,7 @@ Soroban contracts in Rust, in a single workspace under [`contracts/`](./contract
 | `perpetual_royalties` | Heritage items, resales, royalty and Tequio | [`CCNPTD…`](https://stellar.expert/explorer/testnet/contract/CCNPTDDVW3RW53YQACZ2UFFHVLUJXNCMZ3TSK7TB552SUU6DDL26FRKU) |
 | `attestation_registry` | **Practice material only.** Not redeployed and not for mainnet: attestations move to Attest Protocol (ADR-005) | [`CAIYZN…`](https://stellar.expert/explorer/testnet/contract/CAIYZNZIFHFU357CVFC5UF2YNHBI7KPVORPOGHOBN2HBI4EDQQGIUNHT) |
 | `fair_escrow` | **Teaching material only.** The real escrow is Trustless Work | [`CCVDEQ…`](https://stellar.expert/explorer/testnet/contract/CCVDEQ64Q4PJX73HLLPL3OYXLW4ARA652I34ZYIDQDXYQDQVJNLFSAQB) |
-A single redeployment is planned once [#110](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/110) lands (constructors, closed data fields, admin-only `upgrade`, token allow-list, royalty checks).
+A single redeployment is planned once [#110](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/110) lands (constructors, closed data fields, admin-only `upgrade`, token allow-list, royalty checks).
 ---
 ## Implementation status
 This is a working prototype. Every PR that changes a module status must update this table.
@@ -126,21 +126,21 @@ This is a working prototype. Every PR that changes a module status must update t
 |---|---|---|
 | PWA (React + Vite, service worker) | ✅ Real | Installable app; assets cached for offline use. |
 | Offline storage ([`offlineStorage.ts`](./src/utils/offlineStorage.ts)) | ✅ Real | Saves lots in IndexedDB (localStorage fallback). |
-| Soroban contracts ([`contracts/`](./contracts/)) | ✅ Real, testnet | 4 contracts with tests. Not audited, not on mainnet; redeployment pending [#110](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/110). |
+| Soroban contracts ([`contracts/`](./contracts/)) | ✅ Real, testnet | 4 contracts with tests. Not audited, not on mainnet; redeployment pending [#110](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/110). |
 | Chain ports ([`src/core/chain/`](./src/core/chain/)) | 🟡 Architecture ready | Ports and demo implementation with tests. The real implementations are open issues. |
 | Protocol fees ([`protocolFees.ts`](./src/config/protocolFees.ts)) | 🟡 Test values | Aligned with the contracts; final values depend on the tax and legal review. |
-| Hosting | 🟡 Google AI Studio only | Vercel with previews per PR is open ([#170](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/170)). |
+| Hosting | 🟡 Google AI Studio only | Vercel with previews per PR is open ([#170](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/170)). |
 | Server and database design ([`SERVIDOR.md`](./docs/arquitectura/SERVIDOR.md), [`BASE_DE_DATOS.md`](./docs/arquitectura/BASE_DE_DATOS.md)) | 🟡 Documented | Routes, tables and rules are specified; the code is open issues. |
 | Attestations on Attest Protocol and voice engine | 🟡 Documented | ADR-005 and ADR-007 plus issues #140–#167; nothing built yet. |
-| Chat, image analysis, transcription ([`server.ts`](./server.ts)) | 🟡 Experimental | Records real audio and calls Gemini when `GEMINI_API_KEY` is set. Voice does **not** register a lot yet ([#155](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/155)). Without the key, some replies are invented (a "verified" transcription, fixed image diagnoses); to be fixed in [#154](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/154). Use the free Google AI Studio tier only with invented data ([ADR-006](./docs/adr/ADR-006-DATOS-FUERA-DE-LA-CADENA-E-IA.md), D1). |
-| Catalog and data ([`mockData.ts`](./src/data/mockData.ts)) | 🔴 Demo only | No database yet: buyer products are fictional demo data, and registered lots live only in app state ([#156](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/156)). |
+| Chat, image analysis, transcription ([`server.ts`](./server.ts)) | 🟡 Experimental | Records real audio and calls Gemini when `GEMINI_API_KEY` is set. Voice does **not** register a lot yet ([#155](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/155)). Without the key, some replies are invented (a "verified" transcription, fixed image diagnoses); to be fixed in [#154](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/154). Use the free Google AI Studio tier only with invented data ([ADR-006](./docs/adr/ADR-006-DATOS-FUERA-DE-LA-CADENA-E-IA.md), D1). |
+| Catalog and data ([`mockData.ts`](./src/data/mockData.ts)) | 🔴 Demo only | No database yet: buyer products are fictional demo data, and registered lots live only in app state ([#156](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/156)). |
 | Public API `/api/v1/*`, `useYucuProtocol` hooks, `YucuPassportBadge` | 🔴 Simulated | The endpoints return fixed or random values; the hooks and the badge consume them. Not a real verification service yet. |
-| `SorobanAdapter.ts`, `StellarLiveClient.ts` | 🔴 Simulated / partial | Fake hashes or `simulated: true`; to be replaced by the ports ([#105](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/105), [#109](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/109)). |
-| `TrustlessWorkEscrowAdapter.ts` | 🔴 Simulated | In-memory escrows; to be replaced by the real `EscrowPort` ([#96](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/96)). |
+| `SorobanAdapter.ts`, `StellarLiveClient.ts` | 🔴 Simulated / partial | Fake hashes or `simulated: true`; to be replaced by the ports ([#105](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/105), [#109](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/109)). |
+| `TrustlessWorkEscrowAdapter.ts` | 🔴 Simulated | In-memory escrows; to be replaced by the real `EscrowPort` ([#96](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/96)). |
 | `HybridSettlementOrchestrator.ts` | 🔴 Simulated | Fixed exchange rates and locally generated SPEI folios; to be replaced by `PayoutPort`. |
 | `RaizAIOracles.ts`, `YucuAgentSwarm.ts` | 🔴 Simulated | Fixed scores and `CERTIFIED` results; no satellite or lab data. |
 | `SyncEngine.ts`, `RaizAuthEngine.ts` | 🔴 Simulated | `setTimeout` sync; fixed OTP and placeholder addresses. |
-| `CryptoEngine.ts` | 🔴 To fix | Hash fallback is not real SHA-256 ([#120](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/120)). |
+| `CryptoEngine.ts` | 🔴 To fix | Hash fallback is not real SHA-256 ([#120](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/120)). |
 **Not a certification.** Quality, EUDR, carbon or "AI certified" labels shown in the app are demonstrations. Yucu does not issue official certifications.
 ---
 ## Roadmap
@@ -169,15 +169,15 @@ Independent: #120 real SHA-256 · #121 buyer privacy · #106 no fake verificatio
 | **Resale royalties** | Contract on testnet; hardening open | #110, #137 |
 | **Attestations and voice engine** | ADRs accepted for testnet; built on Attest Protocol, whose v3 changes were accepted | [ADR-005](./docs/adr/ADR-005-INFRAESTRUCTURA-DE-ATESTACIONES.md), [ADR-007](./docs/adr/ADR-007-MOTOR-DE-ATESTACIONES-POR-VOZ.md), #140–#143, #148, #151, #154, #155, #158, #162–#167 |
 | **Server, data and hosting** | Documented; code open | [`SERVIDOR.md`](./docs/arquitectura/SERVIDOR.md), [`BASE_DE_DATOS.md`](./docs/arquitectura/BASE_DE_DATOS.md), #106, #154, #156, #157, #170 |
-| **Validation** | Field work | The problem is supported by exploratory interviews with artisans and 14 buyers ([`HITO_1.3`](./docs/ux-testing/HITO_1.3_VALIDACION_COMPRADORES.md)). The only usability score measured so far is SUS 55, below the 68 benchmark, with 3 students acting as buyers; to be retested with real users. Buyers ([#68](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/68)), brands ([#131](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/131)), disputes ([#103](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/103)) |
+| **Validation** | Field work | The problem is supported by exploratory interviews with artisans and 14 buyers ([`HITO_1.3`](./docs/ux-testing/HITO_1.3_VALIDACION_COMPRADORES.md)). The only usability score measured so far is SUS 55, below the 68 benchmark, with 3 students acting as buyers; to be retested with real users. Buyers ([#68](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/68)), brands ([#131](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/131)), disputes ([#103](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/103)) |
 | **Before mainnet** | Open | Legal entity, tax and legal opinion, threat model, audit, community consent |
 ---
 ## Quickstart
 **Fastest:** open the repo in GitHub Codespaces (**Code → Codespaces → Create**) or in VS Code with *Dev Containers*. Node 22 and the dependencies come installed; for `contracts/`, pick the "Yucu (contratos Soroban)" configuration, which adds Rust.
 **On your own computer:** Node 22 ([`.nvmrc`](./.nvmrc)). Rust and the Stellar CLI are only needed for the contracts. Step-by-step for Ubuntu or WSL in [`CONTRIBUTING.md`](./CONTRIBUTING.md#-1-local-development-setup).
 ```bash
-git clone https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol.git
-cd chann-pay-chann-pay-yucu-protocol
+git clone https://github.com/Open-Hub-Tec/chann-pay-yucu-protocol.git
+cd chann-pay-yucu-protocol
 nvm use
 npm ci
 cp .env.example .env # optional: GEMINI_API_KEY for the AI features (free tier: invented data only, ADR-006 D1)
@@ -196,8 +196,8 @@ cargo test --locked
 ```
 ---
 ## Contributing
-Yucu is built by students as part of their courses, and some issues are open to everyone. **Issues labeled [`open-to-all`](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/labels/open-to-all) can be taken by any contributor**, including through Drips Wave. The other issues are course work: a pull request from outside the course for one of them is closed without merging. Bug reports, questions and field feedback from anyone are welcome as issues.
-* **Module issues** (`[W…]`, with a `modulo: …` label) are taken by student teams, one module per team; see [#152](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/152).
+Yucu is built by students as part of their courses, and some issues are open to everyone. **Issues labeled [`open-to-all`](https://github.com/chann-pay/chann-pay-yucu-protocol/labels/open-to-all) can be taken by any contributor**, including through Drips Wave. The other issues are course work: a pull request from outside the course for one of them is closed without merging. Bug reports, questions and field feedback from anyone are welcome as issues.
+* **Module issues** (`[W…]`, with a `modulo: …` label) are taken by student teams, one module per team; see [#152](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/152).
 * **Course deliverables** (label `tecnm-sprint-4`) are reserved for the assigned team.
 * **Open issues** (label `open-to-all`) can be taken by anyone, after the maintainer assigns them.
 * Yucu is part of the [Drips Stellar Wave](https://www.drips.network/wave/stellar). Issues labeled `Stellar Wave` are in the current Wave: apply in the Drips app, not only with a GitHub comment ([how to apply](./CONTRIBUTING.md#applying-through-drips-wave)). Issues labeled `drips-eligible` can be added to a later Wave. There is no guaranteed reward.
@@ -226,10 +226,10 @@ Yucu is built by students as part of their courses, and some issues are open to 
 | Field research and privacy rules | [`docs/research/`](./docs/research/), [`PRIVACIDAD.md`](./docs/research/PRIVACIDAD.md) |
 | Usability testing and field guides | [`docs/ux-testing/`](./docs/ux-testing/) |
 | Student guides | [`docs/guides/`](./docs/guides/), [`docs/estudiantes/`](./docs/estudiantes/) |
-| Attestation specification: the new one ([#140](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/140)) will be `ATTESTATION_SPEC.md`; the other files there are **obsolete** drafts superseded by ADR-005 | [`docs/standards/`](./docs/standards/) |
+| Attestation specification: the new one ([#140](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/140)) will be `ATTESTATION_SPEC.md`; the other files there are **obsolete** drafts superseded by ADR-005 | [`docs/standards/`](./docs/standards/) |
 ---
 ## Team
 * **Institution:** Instituto Tecnológico de Tlaxiaco (TecNM), Ingeniería en Sistemas Computacionales. Oaxaca, Mexico.
 * **Faculty advisor and maintainer:** Mtro. José Alfredo Román Cruz.
-* **Contributors:** student teams of Open Hub ([contributors](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/graphs/contributors)).
+* **Contributors:** student teams of Open Hub ([contributors](https://github.com/chann-pay/chann-pay-yucu-protocol/graphs/contributors)).
 * **License:** [MIT](./LICENSE).

@@ -46,7 +46,7 @@ Attest Protocol es la base: guarda, revoca y valida, con un contrato auditado qu
 * Confirmar la conversión a pesos (MXNe a SPEI) y el piloto de MicoPay.
 * Piloto de campo con consentimiento y revisión de un abogado ([ADR-004](../adr/ADR-004-PAGOS-EN-PESOS-SIN-BILLETERA.md), sección 5).
 ## 8. Un solo repositorio: dónde va cada cosa
-`chann-pay-chann-pay-yucu-protocol` ya es un monorepo: la PWA, el servidor y los contratos viven juntos. Se mantiene así, sin reorganizar carpetas por ahora (decisión del 29 de octubre de 2026).
+`chann-pay-yucu-protocol` ya es un monorepo: la PWA, el servidor y los contratos viven juntos. Se mantiene así, sin reorganizar carpetas por ahora (decisión del 29 de octubre de 2026).
 **Por qué un solo repositorio**
 * Drips Wave aprueba cada repositorio por separado y un repositorio rechazado no se puede volver a postular. Separar piezas sería arriesgar esa aprobación y repartir el historial de los estudiantes.
 * El verificador público (#142), la consola de emisores (#143) y la página de impacto (#151) son entradas del mismo proyecto Vite (`verificar.html`, `consola.html`, `impacto.html`) y comparten `src/core/` sin publicar paquetes.
@@ -56,7 +56,7 @@ Attest Protocol es la base: guarda, revoca y valida, con un contrato auditado qu
 * Herramientas como Turborepo o Nx agregan configuración que no hace falta con este tamaño.
 **Dónde va lo nuevo**
 ```
-chann-pay-chann-pay-yucu-protocol/
+chann-pay-yucu-protocol/
 ├── src/ PWA y entradas de Vite (verificar, consola, impacto). No se mueve.
 ├── server.ts Servidor. No se mueve.
 ├── contracts/ Workspace de Cargo. El índice y las reglas de atestaciones (ADR-005, D2 y D5) entran aquí.
@@ -65,8 +65,8 @@ con npm workspaces, que ya trae Node.
 ```
 **Cuándo revisar esta decisión:** cuando se publique el primer paquete en npm, cuando haya más de un servidor, o cuando el CI tarde tanto que convenga correr solo lo que cambió. Si el índice o el motor necesitan su propio repositorio para que otros los adopten (ADR-005, pregunta 6; ADR-007, pregunta 4), se separa con `git subtree split`, que conserva el historial y los commits de los estudiantes.
 ## English summary
-This document describes the v2 architecture of chann-pay-chann-pay-yucu-protocol, accepted on October 29, 2026, together with ADR-005, ADR-006, and ADR-007. It is intended for contributors and students who need to understand how the system is organized before writing code.
+This document describes the v2 architecture of chann-pay-yucu-protocol, accepted on October 29, 2026, together with ADR-005, ADR-006, and ADR-007. It is intended for contributors and students who need to understand how the system is organized before writing code.
 The architecture has six layers: people, apps, ports, prepare-and-sign, Stellar, and off-chain payments. Apps only talk to ports (`src/core/chain/ports.ts`), and the server never receives private keys or money.
 On Stellar: escrow through Trustless Work, lot passports, and attestation records stored on-chain. Off-chain: fiat payments in pesos directly to the artisan, the attestation index, Yucu rules, and the voice/text attestation engine.
-An open assumption is whether the public verifier and issuer console are separate apps from the artisan PWA, or a single PWA with roles. Currently they share `src/core/` as Vite entries (`verificar.html`, `consola.html`, `impacto.html`) in one monorepo (`chann-pay-chann-pay-yucu-protocol`).
+An open assumption is whether the public verifier and issuer console are separate apps from the artisan PWA, or a single PWA with roles. Currently they share `src/core/` as Vite entries (`verificar.html`, `consola.html`, `impacto.html`) in one monorepo (`chann-pay-yucu-protocol`).
 New pieces include `AttestationPort`, a public verifier, an issuer console, and Yucu index and rules built on top of Attest Protocol (audited, external). Attestations use Attest Protocol as a base, not a custom registry. The system follows a "prepare on server, sign on phone, send via port" pattern, with no custodial keys.

@@ -2,7 +2,7 @@
 
 **Entre:** el Comité Comunitario de Cultura y Lengua de Santa María Cuquila, Tlaxiaco, Oaxaca ("la organización")
 **Y:** el Equipo 5 de la asignatura Gestión de Proyectos de Software (SCG-1009) del TecNM Campus Tlaxiaco ("el equipo"): @elisa1223 @Yare-mon @DiegoLV117 @DaisyOrtiz2
-**Proyecto:** chann-pay-chann-pay-yucu-protocol · módulo #168 "La IA sugiere, no certifica"
+**Proyecto:** chann-pay-yucu-protocol · módulo #168 "La IA sugiere, no certifica"
 **Lugar y fecha del borrador:** Tlaxiaco, Oaxaca, 22 de noviembre de 2026
 
 > Esta carta es un acuerdo de buena fe. No crea obligaciones económicas ni legales para ninguna de las partes. No sustituye la revisión jurídica del Tecnológico. En este repositorio público no aparecen nombres, firmas, voces, fotos ni teléfonos de nadie de la comunidad: solo cargos.

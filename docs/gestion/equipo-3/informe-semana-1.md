@@ -16,10 +16,10 @@
 
 | Entregable | Planeado | Estado al corte | Evidencia |
 |---|---|---|---|
-| #212 Propuesta Final | 2026-11-16 | PR abierto; validador ✅; aprobado por @Jazlynn22 | [PR #340](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/pull/340) |
-| #213 Plan de informe | 2026-11-17 | Este PR | [#213](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/213) |
-| #214 Carta (borrador) | 2026-11-17 | Borrador en PR aparte | [#214](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/214) |
-| E1, E2, E4 y E5 del módulo #120 | 2026-11-24 a 2026-11-28 | ✅ Terminados: fusionado el 2026-11-23 | [PR #341](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/pull/341) |
+| #212 Propuesta Final | 2026-11-16 | PR abierto; validador ✅; aprobado por @Jazlynn22 | [PR #340](https://github.com/chann-pay/chann-pay-yucu-protocol/pull/340) |
+| #213 Plan de informe | 2026-11-17 | Este PR | [#213](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/213) |
+| #214 Carta (borrador) | 2026-11-17 | Borrador en PR aparte | [#214](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/214) |
+| E1, E2, E4 y E5 del módulo #120 | 2026-11-24 a 2026-11-28 | ✅ Terminados: fusionado el 2026-11-23 | [PR #341](https://github.com/chann-pay/chann-pay-yucu-protocol/pull/341) |
 | E3 Foto sin GPS y huella completa | 2026-11-26 | 🟡 A medias: la huella ya usa la foto completa; falta quitar el GPS y los metadatos antes de calcularla, con su prueba | PR #341 (parte de la huella) |
 | E6 Revisión y calidad | 2026-11-30 | Pendiente | — |
 | E7 Demostración en la Feria | 2026-12-01 | Pendiente | — |

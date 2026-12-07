@@ -1,4 +1,4 @@
-﻿# Plantilla de minuta — Equipo 2, chann-pay-chann-pay-yucu-protocol
+﻿# Plantilla de minuta — Equipo 2, chann-pay-yucu-protocol
 
 > Registrar acuerdos reales. No incluir nombres, teléfonos, voces, fotografías, firmas ni identificaciones de personas de la comunidad. Usar roles para participantes externos y `@usuario` solo cuando esté confirmado y sea apropiado.
 

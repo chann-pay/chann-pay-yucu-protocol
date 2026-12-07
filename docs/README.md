@@ -1,7 +1,7 @@
-# chann-pay-chann-pay-yucu-protocol
-# 📚 Technical Documentation Index: chann-pay-chann-pay-yucu-protocol
+# chann-pay-yucu-protocol
+# 📚 Technical Documentation Index: chann-pay-yucu-protocol
 ### *Instituto Tecnológico de Tlaxiaco (TecNM) • Stellar & Soroban • Drips Network*
-Welcome to the technical documentation hub for **chann-pay-chann-pay-yucu-protocol**. To maintain a clean, organized, and accessible codebase for student-researchers, maintainers, and international evaluators, documentation is structured across the following sections:
+Welcome to the technical documentation hub for **chann-pay-yucu-protocol**. To maintain a clean, organized, and accessible codebase for student-researchers, maintainers, and international evaluators, documentation is structured across the following sections:
 ---
 ## 🏛️ 1. Architecture & MVP Specifications
 * [**`ARCHITECTURE.md`**](./ARCHITECTURE.md): capas, puertos, quién firma qué y los flujos de la fase 1 y la fase 2 (ADR-003 y ADR-004).

@@ -1,6 +1,6 @@
 # Buyer user stories: catalog and purchase
 
-These user stories describe how a buyer browses the community showcase, chooses a product and pays in chann-pay-chann-pay-yucu-protocol. They are written for contributors who need to understand the design before touching the code.
+These user stories describe how a buyer browses the community showcase, chooses a product and pays in chann-pay-yucu-protocol. They are written for contributors who need to understand the design before touching the code.
 
 **Who the buyer is.** Most buyers are older people with little digital experience (see the *Style* section of [AGENTS.md](../../AGENTS.md#estilo)). Short sentences, large controls and the option to speak instead of type matter more than extra features.
 

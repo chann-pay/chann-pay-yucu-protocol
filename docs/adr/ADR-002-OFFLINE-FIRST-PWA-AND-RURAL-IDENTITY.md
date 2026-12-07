@@ -3,7 +3,7 @@
 
 * **Status:** Accepted / Implemented
 * **Date:** September 2026
-* **Deciders:** chann-pay-chann-pay-yucu-protocol Architecture Team, TecNM Campus Tlaxiaco
+* **Deciders:** chann-pay-yucu-protocol Architecture Team, TecNM Campus Tlaxiaco
 * **Context:** Critical architectural review with Alberto Chaves and Brandon regarding open web standards vs. proprietary messaging platform lock-in.
 
 ---

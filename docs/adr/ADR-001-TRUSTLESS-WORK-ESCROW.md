@@ -3,7 +3,7 @@
 
 * **Status:** Accepted / Implemented
 * **Date:** September 2026
-* **Deciders:** chann-pay-chann-pay-yucu-protocol Architecture Team, TecNM Campus Tlaxiaco
+* **Deciders:** chann-pay-yucu-protocol Architecture Team, TecNM Campus Tlaxiaco
 * **Context:** Architectural review with Alberto Chaves (Tech Rebel / Trustless Work) and Brandon (Stellar Ecosystem)
 
 ---
@@ -18,7 +18,7 @@ Developing, auditing, and maintaining a proprietary custom escrow contract from 
 ---
 
 ### 2. Decision
-**Adopt Trustless Work's audited smart contract infrastructure on Soroban (`@trustlesswork/sdk`) as the official conditioned escrow engine for chann-pay-chann-pay-yucu-protocol.**
+**Adopt Trustless Work's audited smart contract infrastructure on Soroban (`@trustlesswork/sdk`) as the official conditioned escrow engine for chann-pay-yucu-protocol.**
 
 Trustless Work provides:
 * Battle-tested, audited escrow smart contracts deployed on the Stellar / Soroban network.

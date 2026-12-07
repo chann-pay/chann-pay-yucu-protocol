@@ -76,4 +76,4 @@ Las pruebas de usabilidad y fricción se extendieron a **4 comunidades indígena
 * El sello se confundió con un trámite de Hacienda o un cobro (TEST_02 y TEST_03).
 * La letra chica y en gris claro no se lee con el sol.
 
-**Lo que estas pruebas no cubrieron**, porque esas pantallas todavía no funcionan de verdad: registrar un lote hablando, firmar con PIN, cobrar en pesos y medir el SUS con artesanas. La navegación por voz en mixteco descrita arriba es una propuesta, no una función de la app; el mixteco se evalúa en [#158](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/158).
+**Lo que estas pruebas no cubrieron**, porque esas pantallas todavía no funcionan de verdad: registrar un lote hablando, firmar con PIN, cobrar en pesos y medir el SUS con artesanas. La navegación por voz en mixteco descrita arriba es una propuesta, no una función de la app; el mixteco se evalúa en [#158](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/158).

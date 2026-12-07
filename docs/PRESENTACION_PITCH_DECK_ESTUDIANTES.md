@@ -53,7 +53,7 @@
   * **Café Pergamino de Altura (Yucuhiti / Tlaxiaco):** Productor recibe 18% en báscula de carretera ($35 MXN/kg). Coyote revende a $180-$250 MXN/kg como café de especialidad.
   * **Mezcal Puro Ancestral (Yautepec / Tlaxiaco):** Mezcal genuino a $340 MXN/L compite deslealmente contra mezcal adulterado a $50 MXN/L vendido con fotos de "campesinos con sombrero".
   * **Artesanías de Palma (San Juan Mixtepec):** La artesana percibe $1.00 a $2.00 MXN por hora trabajada ($15 a $30 MXN por pieza de 15 horas). Coyote revende a $150-$300 MXN (+1000% markup).
-* **Solución de chann-pay-chann-pay-yucu-protocol:** 98% del valor directo a la familia productora y 2% al fondo comunal de obras (Tequio).
+* **Solución de chann-pay-yucu-protocol:** 98% del valor directo a la familia productora y 2% al fondo comunal de obras (Tequio).
 
 ---
 

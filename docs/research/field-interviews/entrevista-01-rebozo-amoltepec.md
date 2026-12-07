@@ -5,7 +5,7 @@
 - **Artisan:** Rebozo artisan, Amoltepec (62 years old, backstrap weaver)
 - **Native Language:** Tu'un Savi (Mixteco) - speaks basic Spanish
 - **Interview Date:** 2026-10-01
-- **Researcher:** Open Hub TecNM / chann-pay-chann-pay-yucu-protocol
+- **Researcher:** Open Hub TecNM / chann-pay-yucu-protocol
 
 ## 2. The Economic Pain & Injustice (Real Numbers)
 - **Craft piece:** Traditional wool rebozo dyed with natural cochineal.

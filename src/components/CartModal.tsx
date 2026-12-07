@@ -47,7 +47,7 @@ export const CartModal: React.FC<CartModalProps> = ({
         `• ${it.quantity}x ${it.title} ($${it.price * it.quantity} MXN) - Artesana: ${it.artisanName} (${it.location})`
     )
     .join('\n');
-  const whatsappMessage = `¡Hola! Me pongo en contacto desde chann-pay-chann-pay-yucu-protocol para pactar la compra directa del siguiente pedido:\n\n${whatsappSummaryText}\n\n💰 Total Comercio Justo: $${total} MXN (100% directo a artesanas)\n\nMe gustaría acordar con ustedes el punto de entrega (en la Mixteca/Oaxaca) o el envío por paquetería comercial.`;
+  const whatsappMessage = `¡Hola! Me pongo en contacto desde chann-pay-yucu-protocol para pactar la compra directa del siguiente pedido:\n\n${whatsappSummaryText}\n\n💰 Total Comercio Justo: $${total} MXN (100% directo a artesanas)\n\nMe gustaría acordar con ustedes el punto de entrega (en la Mixteca/Oaxaca) o el envío por paquetería comercial.`;
   const whatsappUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(whatsappMessage)}`;
 
   const getPaymentLabel = (m: 'spei' | 'efectivo' | 'escrow') => {

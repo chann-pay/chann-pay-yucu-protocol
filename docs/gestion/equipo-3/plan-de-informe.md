@@ -1,6 +1,6 @@
 # Plan de informe · Equipo 3
 
-**Sub-issue:** [#213](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/213) · Issue padre: [#199](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/199) · Módulo: [#120](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/120) · Organización: Yosondua
+**Sub-issue:** [#213](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/213) · Issue padre: [#199](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/199) · Módulo: [#120](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/120) · Organización: Yosondua
 **Equipo:** @IsaiasBrayanLopez (eduScrum Master), @AlexViva-0, @Jazlynn22
 
 Este plan dice a quién le informamos, qué, cuándo y cómo, para que cada quien pueda tomar decisiones a tiempo. Las fechas y el costo salen de la [Propuesta Final](propuesta.md) (44 h, $6,600 MXN, Feria de Integración el 2026-12-01).

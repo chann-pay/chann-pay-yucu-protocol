@@ -1,4 +1,4 @@
-# 🌾 MVP Specification (draft, pending field validation): chann-pay-chann-pay-yucu-protocol
+# 🌾 MVP Specification (draft, pending field validation): chann-pay-yucu-protocol
 ### *Traceability, Visibility, and Verifiable Provenance in Tlaxiaco, Oaxaca*
 
 * **Version:** 1.2.0 (Release Candidate MVP)

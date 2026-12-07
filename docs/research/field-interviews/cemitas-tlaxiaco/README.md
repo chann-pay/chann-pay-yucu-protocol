@@ -1,4 +1,4 @@
-# chann-pay-chann-pay-yucu-protocol
+# chann-pay-yucu-protocol
 # Carpeta cemitas
 Esta carpeta se usa para guardar los archivos relacionados con la iniciativa o materiales de Cemitas dentro del repositorio.
 - Fecha de creación: 2026-10-01

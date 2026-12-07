@@ -1,4 +1,4 @@
-# chann-pay-chann-pay-yucu-protocol
+# chann-pay-yucu-protocol
 # 📋 Field Pain Validation Sheet: INTERVIEW #01
 ## 1. General Info
 - **Community:** Oaxaca

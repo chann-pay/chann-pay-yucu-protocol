@@ -14,9 +14,9 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
         manifest: {
           id: '/',
-          name: 'chann-pay-chann-pay-yucu-protocol - Plataforma Rural',
+          name: 'chann-pay-yucu-protocol - Plataforma Rural',
           short_name: 'Yucu',
-          description: 'chann-pay-chann-pay-yucu-protocol: Plataforma comunitaria de atestaciones físicas, trazabilidad RWA y comercio justo en Stellar (Mixteca Oaxaqueña).',
+          description: 'chann-pay-yucu-protocol: Plataforma comunitaria de atestaciones físicas, trazabilidad RWA y comercio justo en Stellar (Mixteca Oaxaqueña).',
           theme_color: '#032517',
           background_color: '#fcf9f3',
           display: 'standalone',

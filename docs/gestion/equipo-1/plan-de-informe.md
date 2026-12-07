@@ -1,10 +1,10 @@
 # Plan de informe · Equipo 1
 
-**Módulo:** cobro en pesos desde la cuenta de la artesana ([#112](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/112) y [#114](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/114)).
+**Módulo:** cobro en pesos desde la cuenta de la artesana ([#112](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/112) y [#114](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/114)).
 **Organización:** Colectivo de Artesanas Textiles de la Mixteca Alta `[DATOS DE EJEMPLO / SIMULADOS]`
 
 > **Aviso de datos de ejemplo (simulados).** Lo marcado `[DATOS DE EJEMPLO / SIMULADOS]` son datos de referencia que autorizó el docente: en los Sprints 1 a 3 el equipo trabajó un caso distinto y todavía no hay validación en campo con una organización productora. No hay nombres reales, teléfonos ni documentos privados ([PRIVACIDAD.md](../../research/PRIVACIDAD.md)).
-**Issue:** [#197](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/197) · Sub-issue [#207](https://github.com/Open-Hub-Tec/chann-pay-chann-pay-yucu-protocol/issues/207)
+**Issue:** [#197](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/197) · Sub-issue [#207](https://github.com/chann-pay/chann-pay-yucu-protocol/issues/207)
 
 Este plan dice a quién le informamos, qué, cuándo y por qué medio. Se aplica desde el Sprint 4 hasta la Feria de Integración (1 de diciembre de 2026).
 

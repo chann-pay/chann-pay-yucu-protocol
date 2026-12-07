@@ -1,4 +1,4 @@
-# 💧 chann-pay-chann-pay-yucu-protocol: Modular Drips & Stellar Grant Issues Backlog
+# 💧 chann-pay-yucu-protocol: Modular Drips & Stellar Grant Issues Backlog
 ### *Technical Issue Specifications for Student-Researchers & Open-Source Contributors*
 
 * **Repository:** `Open-Hub-Tec/yucu`  

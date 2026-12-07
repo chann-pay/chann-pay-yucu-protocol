@@ -1,10 +1,10 @@
-# chann-pay-chann-pay-yucu-protocol Deployment Diagram
+# chann-pay-yucu-protocol Deployment Diagram
 
-This diagram summarizes the documented deployment nodes of chann-pay-chann-pay-yucu-protocol and the communication path through the chain ports.
+This diagram summarizes the documented deployment nodes of chann-pay-yucu-protocol and the communication path through the chain ports.
 The artisan's private key remains on the phone, encrypted with a PIN; the recovery card remains with the artisan.
 The diagram is schematic and avoids real hosts, URLs, keys, and contract IDs.
 
-![chann-pay-chann-pay-yucu-protocol deployment diagram](img/despliegue-yucu.png)
+![chann-pay-yucu-protocol deployment diagram](img/despliegue-yucu.png)
 
 ## Elements
 
